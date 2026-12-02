@@ -44,6 +44,10 @@ h1,h2,h3,h4{font-family:"Fraunces",Georgia,serif;font-weight:800;letter-spacing:
 .praise cite{display:block;margin-top:16px;font:700 .72rem/1.5 "Hanken Grotesk",Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;font-style:normal;color:#d9b25a}
 .praise cite span{display:block;color:#cbbfa8;font-weight:600;letter-spacing:.08em}
 .praise .mark{font-family:"Fraunces",Georgia,serif;font-size:72px;line-height:.5;color:#d9b25a;display:block;height:30px}
+.creds{background:var(--paper2);border-bottom:3px double var(--rule)}
+.creds .wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 0;padding-top:14px;padding-bottom:14px}
+.creds span{font:700 .7rem/1.5 "Hanken Grotesk",Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;padding:0 14px;border-left:1px solid rgba(23,19,15,.35)}
+.creds span:first-child{border-left:0}
 /* front page */
 .front{display:grid;grid-template-columns:250px 1fr 300px;gap:0;margin-top:34px;border-top:3px double var(--rule)}
 .front>*{padding:22px 26px 30px}
@@ -86,12 +90,13 @@ h1,h2,h3,h4{font-family:"Fraunces",Georgia,serif;font-weight:800;letter-spacing:
 .take{background:var(--paper2);border-top:3px double var(--rule);border-bottom:3px double var(--rule);margin-top:10px}
 .take .wrap{padding-top:34px;padding-bottom:38px}
 .take h2{font-size:clamp(34px,4vw,54px);line-height:1;margin-top:8px}
-.take-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:24px;border-top:1px solid var(--rule)}
+.take-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:24px;border-top:1px solid var(--rule)}
 .take-grid div{padding:18px 22px 6px 0}
 .take-grid div+div{border-left:1px solid rgba(23,19,15,.3);padding-left:22px}
 .take-grid img{height:78px;width:auto;margin-bottom:12px;mix-blend-mode:multiply}
 .take-grid h4{font-size:1.15rem;line-height:1.2;margin-bottom:6px}
 .take-grid p{margin:0;font-size:.98rem;line-height:1.5}
+.take3 ol{margin:10px 0 0;padding-left:1.2em}.take3 li{margin:0 0 .7em;font-size:1rem;line-height:1.5}.take3 li b{font-family:"Fraunces",Georgia,serif}
 .breath{display:flex;gap:10px;margin:10px 0 4px}
 .breath span{flex:1;text-align:center;border:1px solid var(--ink);padding:8px 0 6px;font:800 1.5rem/1 "Fraunces",Georgia,serif}
 .breath small{display:block;font:700 .58rem/1.4 "Hanken Grotesk",Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin-top:4px}
@@ -129,7 +134,7 @@ footer .k{color:#d9b25a}
 footer ul{list-style:none;margin:8px 0 0;padding:0}
 @media (max-width:1080px){
  .front{grid-template-columns:1fr 280px}.front .index{display:none}.front>:nth-child(2){padding-left:0;border-left:0}
- .take-grid{grid-template-columns:1fr 1fr}.take-grid div:nth-child(3){border-left:0;padding-left:0}
+ .take-grid{grid-template-columns:1fr}.take-grid div+div{border-left:0;padding-left:0;border-top:1px solid rgba(23,19,15,.3)}
  .lower{grid-template-columns:1fr 1fr}.lower>section:last-child{grid-column:1/-1;border-left:0;border-top:1px solid var(--rule);padding-left:0}
  .photo-grid{grid-template-columns:repeat(3,1fr)}
  footer .wrap{grid-template-columns:1fr 1fr}
@@ -183,6 +188,7 @@ footer ul{list-style:none;margin:8px 0 0;padding:0}
     </div>
   </div>
 </section>
+<div class="creds"><div class="wrap"><span>MBA</span><span>PhD candidate in human performance and resilience, Prescott College</span><span>The only Native American Lithuanian in NAU’s College of Business Hall of Fame</span><span>Centennial Alumni Award, Northern Arizona University</span><span>Faculty, 1440 Multiversity</span><span>Three novels in stores worldwide</span></div></div>
 
 <main class="wrap" id="books">
   <div class="front">
@@ -192,7 +198,7 @@ footer ul{list-style:none;margin:8px 0 0;padding:0}
         <li><a href="#stone-breath"><b><span class="num">I</span>Stone Breath</b><span>Book One. Sedona, Lithuania, Kyoto, the Alps.</span></a></li>
         <li><a href="#council-fire"><b><span class="num">II</span>The Council Fire</b><span>Book Three. Twelve keepers, one pact.</span></a></li>
         <li><a href="#far-messengers"><b><span class="num">III</span>The Far Messengers</b><span>Book Four. Seven days in a valley where the ice used to be.</span></a></li>
-        <li><a href="#take"><b><span class="num">IV</span>What you take from them</b><span>The tools, written out to begin tonight.</span></a></li>
+        <li><a href="#take"><b><span class="num">IV</span>What you take from them</b><span>Nine tools, three books, begin tonight.</span></a></li>
         <li><a href="#free"><b><span class="num">V</span>Five chapters, free</b><span>Read them, or press play.</span></a></li>
         <li><a href="#author"><b><span class="num">VI</span>The author</b><span>Raised on Big Mountain. Three traditions.</span></a></li>
       </ol>
@@ -201,17 +207,18 @@ footer ul{list-style:none;margin:8px 0 0;padding:0}
     <article class="lead" id="stone-breath">
       <p class="k">Book One · Out now in stores worldwide</p>
       <h2>Stone Breath</h2>
-      <p class="deck">From the red rock canyons of Sedona to a temple garden in Kyoto to one hundred miles through the Swiss Alps in the dark.</p>
+      <p class="deck">Keep a stone in your hand while you read. The practice has already started.</p>
       <p class="byline meta">By Tony Skrelūnas · A story of remembering, and what the ancestors left us</p>
       <div class="lead-art">
         <figure style="margin:0"><img src="/assets/img/stone-breath-cover.jpg" width="900" height="1350" alt="The cover of Stone Breath: a hand holding a smooth stone by falling water"><figcaption>The cover is the author’s own photograph.</figcaption></figure>
         <figure style="margin:0"><img src="art/sb/voice_ona.jpg" width="748" height="860" alt="An engraving of Ona, an elder of the Lithuanian village, from the book"><figcaption>Ona, from the drawings inside the book.</figcaption></figure>
       </div>
       <div class="cols">
-        <p class="drop">A Diné man arrives in a Lithuanian village carrying his grandfather’s book, wrapped in a storm-pattern blanket. There he meets Austėja, a mountain runner who hands him back exactly what his own great-grandmother taught him, in another language, on the other side of the world. It ends on a hundred-mile night race across a high Alpine pass.</p>
-        <p>This is ancestral storytelling, with twenty-two tools from three peoples inside it: Diné, Lithuanian and Japanese.</p>
-        <p class="pull">Read it as a story. Take one tool. Pass it on.</p>
-        <p><b>This book is for</b> the executive who has climbed the ladder, the coach who helps everyone else, the high performer who has achieved everything on paper, the athlete past a supposed prime, the surgeon, and the young person walking to the podium to give a first speech. For anyone who feels something missing. For anyone who wants more.</p>
+        <p class="drop">Tonas Yazzie, raised by his Diné great-grandmother on Big Mountain to run with a stone in his hand, now leads a consultancy on four continents. When his Lithuanian grandfather dies, Tonas carries a book of songs, once smuggled across a guarded border, home to a village in the Lithuanian forest. There he meets Austėja, who runs the ridge before dawn and records the old songs, and Ona, who kept his grandfather’s letters for fifty years. A roof falls, the village gathers, and Tonas must decide whether to stay. Then come Kyoto, Arizona and a hundred miles through the Swiss Alps.</p>
+        <p>From the red rock canyons of Sedona to a temple garden in Kyoto, this is ancestral storytelling, with twenty-two tools from three peoples inside it: Diné, Lithuanian and Japanese.</p>
+        <p class="pull">“A stone you keep is only a rock. A stone you pass is a covenant.”<span class="meta" style="display:block;margin-top:6px;font-style:normal">Chapter 20 · The Oak at Dusk</span></p>
+        <p><b>Who it’s for:</b> executives, coaches and athletes, anyone who performs in public, and anyone who has everything and feels something missing.</p>
+        <p>Read it as a story. Take one tool. Pass it on.</p>
       </div>
       <div class="btns">
         <a class="btn solid" href="https://payhip.com/b/AhH6r">Get the book · $16.99</a>
@@ -235,15 +242,15 @@ footer ul{list-style:none;margin:8px 0 0;padding:0}
     <article id="council-fire">
       <p class="k">Book Three · Out now</p>
       <h2>The Council Fire</h2>
-      <p class="deck">The original instructions for the world we rebuild.</p>
+      <p class="deck">Everyone can feel it. Here is how a people crosses a breaking world.</p>
       <div class="story-art">
         <img class="cover" src="/assets/img/council-fire-cover.jpg" alt="The Council Fire cover: the author’s New Year’s fire, a cream band and a boat" width="820" height="1230">
         <div>
-          <p style="margin-top:0">Twelve keepers from twelve peoples, each raised by a nation that has already lived through the end of a world, sit down around one small fire they made on purpose. They carry their traditions’ tested tools through a global unraveling, and set a pact so their descendants can find each other again.</p>
+          <p style="margin-top:0">Twelve keepers on six continents have never met. In a German coal valley, a water keeper tends pumps that must run forever. A seed keeper carries her potatoes up the Andes ahead of the heat. A Diné woman means to own the sun over her land, not rent it. As the seasons slip, letters their grandparents began bring all twelve to one fire on a Lithuanian hill. There they build a council that asks one question of everything.</p>
         </div>
       </div>
-      <p>Part story, part working manual: a four-capital ledger, a governance architecture, and a hundred-year healing path.</p>
-      <p class="pull">It is a warning, for our time. It is a map, for theirs.</p>
+      <p>The stakes are plain: what a people knows can skip one generation and still be picked up. Not two. A novel a family can read aloud by a fire, and a book a team or a town can run its meetings by.</p>
+      <p class="pull">“We are not inventing a new economy. We are remembering an old one, and we are not the first to remember it.”</p>
       <p class="meta">Early review: “A diagnosis and a remedy, a warning and a map — offered in the form that lasts: as story.”</p>
       <div class="btns">
         <a class="btn solid" href="https://payhip.com/b/GB2eg">Get the book</a>
@@ -277,11 +284,20 @@ footer ul{list-style:none;margin:8px 0 0;padding:0}
   <div class="wrap">
     <p class="k">What you take from these books</p>
     <h2>Tools you can begin tonight.</h2>
-    <div class="take-grid">
-      <div><img src="art/fm/stone-circle.jpg" alt=""><h4>The Stone Breath</h4><p>An old runner’s breath that settles the body in three minutes, standing still, anywhere.</p><div class="breath"><span>4<small>In</small></span><span>4<small>Hold</small></span><span>6<small>Out</small></span><span>4<small>Hold</small></span></div></div>
-      <div><img src="art/fm/braided-rope.jpg" alt=""><h4>Twenty-two tools, three peoples</h4><p>Diné, Lithuanian and Japanese practices for endurance, belonging and purpose, woven into the story of Stone Breath.</p></div>
-      <div><img src="art/fm/fire-stones.jpg" alt=""><h4>The four-capital ledger</h4><p>From The Council Fire: a way for a family, a team or a town to count what it truly holds, and a hundred-year path to keep it.</p></div>
-      <div><img src="art/fm/sun-path.jpg" alt=""><h4>The Seven Disciplines</h4><p>From The Far Messengers: the disciplines of the far messenger, and seven pieces cut to the size of a voice for reading aloud.</p></div>
+    <div class="take-grid take3">
+      <div><img src="art/fm/stone-gold-seam.jpg" alt=""><p class="k" style="color:var(--ink)">Stone Breath</p><ol>
+        <li><b>The Stone Breath.</b> Stone in hand: in four, hold four, out six, hold four, five times. One minute before any hard conversation or race.</li>
+        <li><b>Four questions to lead any group:</b> what do we love, what is hurting, what do we have, and what can we finish in six months?</li>
+        <li><b>The Headlamp Circle.</b> Name five people who would show up at mile ninety-five of your hardest day, and be someone else’s.</li></ol>
+        <div class="breath"><span>4<small>In</small></span><span>4<small>Hold</small></span><span>6<small>Out</small></span><span>4<small>Hold</small></span></div></div>
+      <div><img src="art/fm/fire-stones.jpg" alt=""><p class="k" style="color:var(--ink)">The Council Fire</p><ol>
+        <li><b>The four-column count.</b> Count your family, team or town as financial, relational, cultural and natural, and name which one has been paying for the other three.</li>
+        <li><b>The council’s one question.</b> Will this plan, deal or purchase repeat the cycles of collapse, or does it honor the great-grandchildren?</li>
+        <li><b>Bring the heart down first.</b> The opening step of the book’s hundred-year healing path.</li></ol></div>
+      <div><img src="art/fm/braided-rope.jpg" alt=""><p class="k" style="color:var(--ink)">The Far Messengers</p><ol>
+        <li><b>The stone in the hand and the counted breath,</b> taught plainly enough to begin tonight.</li>
+        <li><b>The Seven Disciplines</b> of the far messenger, written out at the back of the book.</li>
+        <li><b>Seven pieces cut to the size of a voice,</b> for reading aloud to a family, a team or a room.</li></ol></div>
     </div>
   </div>
 </section>
@@ -304,11 +320,12 @@ footer ul{list-style:none;margin:8px 0 0;padding:0}
       <h2>Tony Skrelūnas</h2>
       <img src="/assets/img/tony-author.jpg" alt="Tony Skrelūnas with his grandfather on a bench" width="640" height="787">
       <p class="cap">With his grandfather.</p>
-      <p>Raised by his great-grandmother in a hogan on Big Mountain, with four hundred sheep and a ceremony every dawn, he learned to read by kerosene lamp. Two traditions came to him by blood, Diné and Lithuanian, and one by choice, Japanese. Every book carries all three.</p>
+      <p>Lithuanian and Diné by blood, Japanese by long study. He was raised by his great-grandmother Masan in a hogan on Big Mountain, listening to ancient stories by lamplight. A three-time executive and the founder of nationally recognized programs and companies, he led the governance restructuring of a still-deeply-cultural nation. He writes to help you remember who you are.</p>
       <ul>
-        <li>PhD candidate, Prescott College: human and organizational performance through Diné, Lithuanian and Japanese lenses</li>
-        <li>Faculty, 1440 Multiversity</li>
-        <li>Four books out, in stores worldwide</li>
+        <li>MBA; PhD candidate in human performance and resilience, Prescott College</li>
+        <li>The only Native American Lithuanian in NAU’s College of Business Hall of Fame</li>
+        <li>Centennial Alumni Award, Northern Arizona University</li>
+        <li>Faculty, 1440 Multiversity; Prescott College’s 2025 PhD commencement speaker</li>
       </ul>
       <div class="btns"><a class="btn" href="/author/">Read his story</a></div>
     </section>
