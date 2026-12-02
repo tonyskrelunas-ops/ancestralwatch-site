@@ -11,7 +11,7 @@
      tribeawaken-capture list on Netlify, with source 'aw-signup-wall' plus the page path. */
 (function () {
   'use strict';
-  var WAIT = 60000, KEY = 'aw.joined', FIRST = 'aw.first';
+  var WAIT = 45000,   /* 12/1/2026: 45 seconds (Tony: "even ancestral watch should require signup after 45 secs .... at least just an email") */ KEY = 'aw.joined', FIRST = 'aw.first';
   var W3F = 'https://api.web3forms.com/submit', W3F_KEY = '057975c1-1a1a-465e-9b5e-3fb6692b2106';
   var LIST = 'https://tribeawaken-capture.netlify.app/';
   // 11/12: the one members list (ancestralpeaks-members, Netlify Blobs) behind First Light and the letters.
@@ -138,7 +138,7 @@
       '<div class="aw-gate__rule" aria-hidden="true"></div>' +
       '<h2 id="awGateH">' + esc(t.h) + '</h2>' +
       '<p class="aw-gate__p">' + esc(t.p) + '</p>' +
-      '<label><span>' + esc(t.name) + '</span><input class="aw-gate__in" name="name" autocomplete="given-name" autocapitalize="words" required></label>' +
+      '<label><span>' + esc(t.name) + '</span><input class="aw-gate__in" name="name" autocomplete="given-name" autocapitalize="words"></label>' +
       '<label><span>' + esc(t.email) + '</span><input class="aw-gate__in" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" required></label>' +
       '<input class="aw-gate__hp" name="botcheck" type="checkbox" tabindex="-1" autocomplete="off" aria-hidden="true">' +
       '<button class="aw-gate__go" type="submit">' + esc(t.btn) + ' <span aria-hidden="true">→</span></button>' +
@@ -161,7 +161,7 @@
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       var name = fName.value.trim(), email = fEmail.value.trim();
-      if (!name) { err.textContent = t.noName; fName.focus(); return; }
+      /* 12/1: the first name is welcome, the email is enough */
       if (!validEmail(email)) { err.textContent = t.noEmail; fEmail.focus(); return; }
       err.textContent = ''; btn.disabled = true; btn.firstChild.nodeValue = t.joining + ' ';
       markJoined(name);
