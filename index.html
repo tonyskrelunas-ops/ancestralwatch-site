@@ -2,755 +2,472 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Ancestral Watch — Novels by Tony Skrelūnas</title>
 <meta name="description" content="Ancient tools for future-proofing generations. Novels of the far messengers and intergenerational healing, by Tony Skrelūnas, a Diné and Lithuanian writer.">
 <link rel="icon" href="/favicon.svg">
-<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-tight-latin.woff2?v=1" crossorigin>
-<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/newsreader-latin.woff2?v=1" crossorigin>
 <link rel="canonical" href="https://ancestralwatch.com/">
-<link rel="stylesheet" href="/assets/aw-home-v3.css?v=2">
-<link rel="stylesheet" href="/assets/aw-editorial.css?v=1">
-<link rel="stylesheet" href="/assets/aw-worldband.css?v=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..900;1,9..144,400..700&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&family=Hanken+Grotesk:wght@500;600;700&display=swap">
+<style>
+:root{--paper:#f1e9d6;--paper2:#e8dec6;--ink:#17130f;--ink2:#4a4037;--mute:#6f6355;--red:#9f2a1d;--gold:#a7802f;--rule:#17130f;--max:1240px}
+*{box-sizing:border-box}
+html{background:var(--paper)}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 19px/1.55 "Newsreader",Georgia,serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 28px}
+.k{font:700 .72rem/1.3 "Hanken Grotesk",Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--red)}
+.meta{font:600 .74rem/1.4 "Hanken Grotesk",Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+h1,h2,h3,h4{font-family:"Fraunces",Georgia,serif;font-weight:800;letter-spacing:-.01em;margin:0;color:var(--ink)}
+.rule{border:0;border-top:1px solid var(--rule);margin:0}
+.rule2{border:0;border-top:3px double var(--rule);margin:0}
+/* top strip */
+.strip{display:flex;justify-content:space-between;gap:16px;padding:12px 0 10px;border-bottom:1px solid var(--rule)}
+.strip span{font:600 .72rem/1.4 "Hanken Grotesk",Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.strip a{text-decoration:none}
+/* masthead */
+.mast{text-align:center;padding:26px 0 14px}
+.mast h1{font-size:clamp(46px,9.2vw,124px);font-weight:900;line-height:.95;letter-spacing:-.025em;font-variation-settings:"opsz" 144}
+.mast p{margin:12px auto 0;max-width:46rem;font-style:italic;font-size:1.08rem;color:var(--ink2)}
+.nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 26px;padding:12px 0;border-top:3px double var(--rule);border-bottom:1px solid var(--rule)}
+.nav a{font:700 .74rem/1.4 "Hanken Grotesk",Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;text-decoration:none}
+.nav a:hover{color:var(--red)}
+/* praise band */
+.praise{background:var(--ink);color:var(--paper);margin-top:26px}
+.praise .wrap{padding-top:40px;padding-bottom:44px}
+.praise .k{color:#d9b25a}
+.praise-grid{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:40px;margin-top:20px}
+.praise blockquote{margin:0}
+.praise blockquote p{margin:0;font-family:"Fraunces",Georgia,serif;font-style:italic;font-weight:500;color:#fbf5e7}
+.praise .q1 p{font-size:clamp(26px,2.6vw,36px);line-height:1.22}
+.praise .q2 p,.praise .q3 p{font-size:clamp(20px,1.7vw,24px);line-height:1.32}
+.praise cite{display:block;margin-top:16px;font:700 .72rem/1.5 "Hanken Grotesk",Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;font-style:normal;color:#d9b25a}
+.praise cite span{display:block;color:#cbbfa8;font-weight:600;letter-spacing:.08em}
+.praise .mark{font-family:"Fraunces",Georgia,serif;font-size:72px;line-height:.5;color:#d9b25a;display:block;height:30px}
+.creds{background:var(--paper2);border-bottom:3px double var(--rule)}
+.creds .wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 0;padding-top:14px;padding-bottom:14px}
+.creds span{font:700 .7rem/1.5 "Hanken Grotesk",Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;padding:0 14px;border-left:1px solid rgba(23,19,15,.35)}
+.creds span:first-child{border-left:0}
+.dateline{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:0;padding:9px 0;border-top:1px solid var(--rule);font:700 .74rem/1.4 "Hanken Grotesk",Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.todayline{background:var(--paper);border-bottom:1px solid var(--rule)}
+.todayline .wrap{display:flex;align-items:baseline;justify-content:center;gap:14px;flex-wrap:wrap;padding-top:16px;padding-bottom:16px;text-align:center}
+.todayline q{font:500 italic clamp(1.15rem,2vw,1.5rem)/1.3 "Fraunces",Georgia,serif;quotes:"“" "”"}
+@media (max-width:760px){.dateline{justify-content:center;text-align:center}.dateline span:last-child{display:none}}
+.adlabel{display:block;text-align:center;font:600 .6rem/1 "Hanken Grotesk",Arial,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--mute);margin:0 0 6px}
+.ad{display:block;text-decoration:none;border:3px double var(--ink);padding:18px 18px 16px;text-align:center;background:var(--paper)}
+.ad:hover{outline:2px solid var(--red);outline-offset:2px}
+.ad h4{font:900 clamp(1.5rem,2.4vw,2.1rem)/1.02 "Fraunces",Georgia,serif;margin:6px 0 8px;letter-spacing:-.01em}
+.ad p{margin:0 0 8px;font-size:.95rem;line-height:1.45}
+.ad .cta{display:inline-block;margin-top:6px;padding:9px 14px;background:var(--ink);color:var(--paper);font:700 .7rem/1 "Hanken Grotesk",Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.ad .url{display:block;margin-top:8px;font:700 .68rem/1 "Hanken Grotesk",Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--red)}
+.ad img{width:100%;margin:8px 0 10px}
+.ad-amm{margin:26px 0 0;background:var(--ink);color:var(--paper);border-color:var(--ink);padding:26px 24px;display:grid;grid-template-columns:1.3fr 1fr;gap:26px;align-items:center;text-align:left}
+.ad-amm .mh{font:900 clamp(2rem,4.6vw,3.6rem)/.95 "Fraunces",Georgia,serif;letter-spacing:-.02em;color:#fbf5e7}
+.ad-amm .tag{font:500 italic clamp(1.1rem,1.8vw,1.4rem)/1.3 "Fraunces",Georgia,serif;color:#d9b25a;margin-top:10px}
+.ad-amm p{color:#e9dfca;font-size:1rem}
+.ad-amm .eds{font:700 .7rem/1.6 "Hanken Grotesk",Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#d9b25a}
+.ad-amm .cta{background:#d9b25a;color:var(--ink)}
+.ad-pair{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:8px}
+.ad-red h4{color:var(--red)}
+.ad-im .prices{display:flex;justify-content:center;gap:18px;margin:6px 0 4px;font:800 1.05rem "Fraunces",Georgia,serif}
+.notices{border-top:3px double var(--rule);margin-top:34px;padding-top:16px}
+.notices h2{font-size:1.9rem;margin:6px 0 12px}
+.notices-grid{column-count:3;column-gap:28px;column-rule:1px solid rgba(23,19,15,.3)}
+.notice{break-inside:avoid;margin:0 0 14px;font-size:.95rem;line-height:1.45}
+.notice b{font:800 .78rem/1.3 "Hanken Grotesk",Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.notice a{color:var(--red)}
+@media (max-width:860px){.ad-amm{grid-template-columns:1fr}.ad-pair{grid-template-columns:1fr}.notices-grid{column-count:1}}
+/* front page */
+.front{display:grid;grid-template-columns:250px 1fr 300px;gap:0;margin-top:34px;border-top:3px double var(--rule)}
+.front>*{padding:22px 26px 30px}
+.front>*+*{border-left:1px solid var(--rule)}
+.front>:first-child{padding-left:0}.front>:last-child{padding-right:0}
+.index ol{list-style:none;margin:12px 0 0;padding:0}
+.index li{padding:12px 0;border-bottom:1px solid rgba(23,19,15,.25)}
+.index li b{display:block;font:700 1.02rem/1.25 "Fraunces",Georgia,serif}
+.index li a{text-decoration:none}
+.index li span{font-size:.86rem;color:var(--ink2)}
+.index .num{font:700 .8rem "Fraunces",Georgia,serif;color:var(--red);margin-right:6px}
+.lead h2{font-size:clamp(52px,6.4vw,92px);line-height:.94;margin-top:10px;font-weight:900;font-variation-settings:"opsz" 144}
+.deck{font-family:"Fraunces",Georgia,serif;font-style:italic;font-weight:400;font-size:1.42rem;line-height:1.3;color:var(--ink2);margin:14px 0 0}
+.byline{margin:16px 0 18px;padding:8px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.lead-art{display:grid;grid-template-columns:1.05fr 1fr;gap:22px;align-items:start;margin:6px 0 18px}
+.lead-art figcaption,.cap{font:500 .78rem/1.45 "Hanken Grotesk",Arial,sans-serif;color:var(--mute);margin-top:7px}
+.cols{column-count:2;column-gap:30px;column-rule:1px solid rgba(23,19,15,.25)}
+.cols p{margin:0 0 .9em}
+.drop:first-letter{float:left;font:900 4.3em/.82 "Fraunces",Georgia,serif;margin:.06em .08em 0 0;color:var(--ink)}
+.pull{font-family:"Fraunces",Georgia,serif;font-style:italic;font-size:1.5rem;line-height:1.28;border-top:3px double var(--rule);border-bottom:1px solid var(--rule);padding:14px 0;margin:6px 0 16px;break-inside:avoid}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.btn{display:inline-block;padding:11px 18px;border:1.5px solid var(--ink);font:700 .76rem/1 "Hanken Grotesk",Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;background:transparent}
+.btn.solid{background:var(--ink);color:var(--paper)}
+.btn:hover{background:var(--red);border-color:var(--red);color:var(--paper)}
+.side h3{font-size:1.3rem;line-height:1.15;margin:8px 0 6px}
+.side .book{display:grid;grid-template-columns:86px 1fr;gap:14px;padding:14px 0;border-bottom:1px solid rgba(23,19,15,.25);text-decoration:none}
+.side .book img{box-shadow:0 6px 14px rgba(23,19,15,.28)}
+.side .book b{font:800 1.08rem/1.2 "Fraunces",Georgia,serif;display:block}
+.side .book span{font-size:.86rem;line-height:1.4;color:var(--ink2);display:block;margin-top:4px}
+.side .book em{font:700 .66rem/1.4 "Hanken Grotesk",Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--red);font-style:normal;display:block;margin-top:6px}
+/* second row */
+.row2{display:grid;grid-template-columns:1fr 1fr;border-top:3px double var(--rule);margin-top:8px}
+.row2>article{padding:26px 30px 34px 0}
+.row2>article+article{border-left:1px solid var(--rule);padding:26px 0 34px 30px}
+.row2 h2{font-size:clamp(38px,4.2vw,60px);line-height:.98;margin-top:10px;font-weight:900}
+.story-art{display:grid;grid-template-columns:150px 1fr;gap:20px;margin:16px 0 14px;align-items:start}
+.story-art img.cover{box-shadow:0 8px 18px rgba(23,19,15,.3)}
+.spot{background:transparent;mix-blend-mode:multiply;filter:contrast(1.05)}
+.shelves{border-top:3px double var(--rule);padding:22px 0 26px;text-align:center}
+.shelf-list{margin:10px 0 8px;font:800 clamp(1.15rem,2.2vw,1.7rem)/1.45 "Fraunces",Georgia,serif}
+.shelf-list i{color:var(--red);font-style:normal;padding:0 .25em}
+.shelf-note{margin:0 auto;max-width:44rem;font-size:.95rem;color:var(--ink2)}
+.features{border-top:3px double var(--rule);padding:22px 0 30px}
+.feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px 28px;margin-top:14px}
+.feat{text-decoration:none;display:block}
+.feat img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.feat .k{margin-top:12px}
+.feat h3{font-size:clamp(1.35rem,2vw,1.8rem);line-height:1.05;margin:6px 0 8px;font-weight:900}
+.feat p{margin:0;font-size:1rem;color:var(--ink2)}
+.feat:hover h3{color:var(--red)}
+@media (max-width:1000px){.feat-grid{grid-template-columns:1fr 1fr}}@media (max-width:760px){.feat-grid{grid-template-columns:1fr;gap:26px}}
+/* takeaways */
+.take{background:var(--paper2);border-top:3px double var(--rule);border-bottom:3px double var(--rule);margin-top:10px}
+.take .wrap{padding-top:34px;padding-bottom:38px}
+.take h2{font-size:clamp(34px,4vw,54px);line-height:1;margin-top:8px}
+.take-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:24px;border-top:1px solid var(--rule)}
+.take-grid div{padding:18px 22px 6px 0}
+.take-grid div+div{border-left:1px solid rgba(23,19,15,.3);padding-left:22px}
+.take-grid img{height:78px;width:auto;margin-bottom:12px;mix-blend-mode:multiply}
+.take-grid h4{font-size:1.15rem;line-height:1.2;margin-bottom:6px}
+.take-grid p{margin:0;font-size:.98rem;line-height:1.5}
+.take3 ol{margin:10px 0 0;padding-left:1.2em}.take3 li{margin:0 0 .7em;font-size:1rem;line-height:1.5}.take3 li b{font-family:"Fraunces",Georgia,serif}
+.breath{display:flex;gap:10px;margin:10px 0 4px}
+.breath span{flex:1;text-align:center;border:1px solid var(--ink);padding:8px 0 6px;font:800 1.5rem/1 "Fraunces",Georgia,serif}
+.breath small{display:block;font:700 .58rem/1.4 "Hanken Grotesk",Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin-top:4px}
+/* lower */
+.lower{display:grid;grid-template-columns:1.1fr 1fr 1fr;margin-top:34px;border-top:3px double var(--rule)}
+.lower>section{padding:24px 28px 34px}
+.lower>section:first-child{padding-left:0}.lower>section:last-child{padding-right:0}
+.lower>section+section{border-left:1px solid var(--rule)}
+.lower h2{font-size:2.1rem;line-height:1.02;margin:8px 0 14px}
+.free li{list-style:none;padding:12px 0;border-bottom:1px solid rgba(23,19,15,.25)}
+.free ul{margin:0;padding:0}
+.free a{text-decoration:none}
+.free b{display:block;font:700 1.08rem/1.25 "Fraunces",Georgia,serif}
+.free span{font-size:.88rem;color:var(--ink2)}
+.free em{font:700 .66rem/1.3 "Hanken Grotesk",Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--red);font-style:normal}
+.author img{width:100%;filter:sepia(.12) contrast(1.02)}
+.author ul{margin:14px 0 0;padding:0}
+.author li{list-style:none;padding:9px 0;border-top:1px solid rgba(23,19,15,.25);font-size:.95rem;line-height:1.4}
+.author li:first-child{border-top:1px solid var(--rule)}
+.reader img{width:150px;float:right;margin:0 0 10px 16px;box-shadow:0 8px 18px rgba(23,19,15,.3)}
+/* photographs */
+.photos{margin-top:30px;border-top:3px double var(--rule);padding-top:22px}
+.photo-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:16px}
+.photo-grid figure{margin:0}
+.photo-grid img{aspect-ratio:4/5;object-fit:cover;width:100%;filter:saturate(.92)}
+/* maps */
+.maps{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:16px}
+.maps img{border:1px solid rgba(23,19,15,.3)}
+/* footer */
+footer{margin-top:44px;background:var(--ink);color:var(--paper)}
+footer .wrap{padding-top:34px;padding-bottom:40px;display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}
+footer h3{color:var(--paper);font-size:2rem;font-weight:900}
+footer p,footer a{color:#d8cdb6;font-size:.92rem;text-decoration:none;line-height:1.8}
+footer .k{color:#d9b25a}
+footer ul{list-style:none;margin:8px 0 0;padding:0}
+@media (max-width:1080px){
+ .front{grid-template-columns:1fr 280px}.front .index{display:none}.front>:nth-child(2){padding-left:0;border-left:0}
+ .take-grid{grid-template-columns:1fr}.take-grid div+div{border-left:0;padding-left:0;border-top:1px solid rgba(23,19,15,.3)}
+ .lower{grid-template-columns:1fr 1fr}.lower>section:last-child{grid-column:1/-1;border-left:0;border-top:1px solid var(--rule);padding-left:0}
+ .photo-grid{grid-template-columns:repeat(3,1fr)}
+ footer .wrap{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+ body{font-size:18px}
+ .wrap{padding:0 16px}
+ .strip span.mid{display:none}
+ .praise-grid{grid-template-columns:1fr;gap:28px}
+ .creds .wrap{flex-direction:column;align-items:center;gap:4px;text-align:center}
+ .creds span{border-left:0!important;padding:0}
+ .front{grid-template-columns:1fr;border-top:3px double var(--rule)}
+ .front>*{padding:20px 0 26px!important;border-left:0!important}
+ .front .side{border-top:1px solid var(--rule)}
+ .lead-art{grid-template-columns:1fr 1fr;gap:12px}
+ .cols{column-count:1}
+ .row2{grid-template-columns:1fr}
+ .row2>article,.row2>article+article{padding:22px 0 28px;border-left:0}
+ .row2>article+article{border-top:1px solid var(--rule)}
+ .story-art{grid-template-columns:120px 1fr;gap:14px}
+ .take-grid{grid-template-columns:1fr}.take-grid div,.take-grid div+div{border-left:0;padding:16px 0 4px;border-bottom:1px solid rgba(23,19,15,.25)}
+ .lower{grid-template-columns:1fr}.lower>section{padding:22px 0 28px!important;border-left:0!important}
+ .lower>section+section{border-top:1px solid var(--rule)}
+ .photo-grid{grid-template-columns:repeat(2,1fr)}
+ .maps{grid-template-columns:1fr}
+ footer .wrap{grid-template-columns:1fr}
+}
+</style>
 </head>
-<body class="ed-home">
-
-<a class="skip" href="#main">Skip to content</a>
-
-<!-- ================= HEADER ================= -->
-<header class="hdr">
-  <div class="wrap hdr__in">
-    <a class="brand" href="/">
-      <img src="/assets/img/author-logo.png?v=2" alt="" aria-hidden="true" width="716" height="676">
-      <span class="brand__txt">The Ancestral Watch<span class="brand__sub">Tony Skrelūnas</span></span>
-    </a>
-    <nav aria-label="Primary">
-      <ul class="nav">
-        <li><a class="is-on" aria-current="page" href="/">Home</a></li>
-        <li><a href="/series/">The Series</a>
-        <a href="/reader/">The Reader</a></li>
-        <li><a href="/read/">Read Free</a></li>
-          <li><a href="/lamplight/">Reading Room</a></li>
-        <li><a href="/tools/">The Tools</a></li>
-        <li><a href="/stories/">Stories</a></li>
-        <li><a href="/author/">The Author</a></li>
-        <li><a href="https://tribeawaken.com">TribeAwaken&nbsp;↗</a></li>
-      </ul>
-    </nav>
-    <div class="hdr__end">
-      <a class="btn hdr__cta" href="https://payhip.com/b/AhH6r">Get Stone Breath</a>
-      <button class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
-        <i></i><i></i><i></i>
-      </button>
-    </div>
+<body>
+<div class="wrap">
+  <div class="strip">
+    <span id="today">December 2, 2026</span>
+    <span class="mid">Now at Barnes &amp; Noble · Two paperbacks coming · <a href="#free">Five chapters free today</a> · <a href="/tools/">The Stone Breath, free</a></span>
+    <span><a href="/ja/news/">日本語</a> · <a href="/lt/news/">Lietuvių</a></span>
   </div>
-  <div class="globebar">
-    <div class="wrap globebar__in">
-      <p class="globebar__lbl">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-          <circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 2.6 15 0 18M12 3c-2.6 2.6-2.6 15 0 18"/>
-        </svg>
-        <span>Read in</span>
-      </p>
-      <ul class="globebar__ls">
-        <li><a class="is-on" href="/" hreflang="en">English</a></li>
-        <li><a href="/ja/" hreflang="ja">日本語</a></li>
-        <li><a href="/lt/" hreflang="lt">Lietuvių</a></li>
-      </ul>
-      <a class="globebar__mail" href="mailto:wisdom@ancestralwatch.com">wisdom@ancestralwatch.com</a>
-    </div>
-  </div>
-</header>
-
-<!-- ================= FULL-SCREEN MENU ================= -->
-<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Site menu">
-  <div class="wrap">
-    <div class="menu__top">
-      <a class="brand" href="/">
-        <img src="/assets/img/author-logo.png?v=2" alt="" aria-hidden="true" width="716" height="676">
-        <span class="brand__txt">The Ancestral Watch<span class="brand__sub">Tony Skrelūnas</span></span>
-      </a>
-      <button class="menu__close" id="menuClose" aria-label="Close menu">&times;</button>
-    </div>
-    <ul class="menu__ls">
-      <li><a href="/"><em>01</em> Home</a></li>
-      <li><a href="/series/"><em>02</em> The Series</a></li>
-      <li><a href="/#free"><em>03</em> Read Free</a></li>
-      <li><a href="/tools/"><em>04</em> The Tools</a></li>
-      <li><a href="/stories/"><em>05</em> Stories</a></li>
-      <li><a href="/author/"><em>06</em> The Author</a></li>
-      <li><a href="https://tribeawaken.com"><em>07</em> TribeAwaken ↗</a></li>
-    </ul>
-    <div class="menu__foot">
-      <a href="/ja/">日本語</a>
-      <a href="/lt/">Lietuvių</a>
-      <a href="mailto:wisdom@ancestralwatch.com">wisdom@ancestralwatch.com</a>
-    </div>
-  </div>
+  <header class="mast">
+    <h1>The Ancestral Watch</h1>
+    <p>Four books by Tony Skrelūnas on the far messengers, the trained carriers every people once raised, and the tools they left for the rest of us.</p>
+  </header>
+  <p class="dateline"><span id="dl-date">Wednesday, December 2, 2026</span><span id="dl-no">Vol. I · No. 2</span><span>Today’s edition · Free to read</span></p>
+  <nav class="nav">
+    <a href="#books">The Books</a><a href="/the-record/">The Record</a><a href="#free">Read Free</a><a href="/tools/">The Tools</a><a href="#author">The Author</a><a href="/stories/">Stories</a><a href="/lamplight/">Reading Room</a><a href="https://ancestralpeaks.com">Ancestral Peaks</a>
+  </nav>
 </div>
 
-<main id="main">
-
-<!-- ================= HERO ================= -->
-<section class="hero hero--ed">
-  <div class="hero__head">
-    <p class="hero__kicker">What a people reads every morning decides something.</p>
-    <h1>They ran so their people would <em>live</em>.</h1>
-  </div>
-  <figure class="ph hero__bleed">
-    <img src="/assets/world/empty-quarter-first-light-1600.jpg" srcset="/assets/world/empty-quarter-first-light-900.jpg 900w, /assets/world/empty-quarter-first-light-1600.jpg 1600w, /assets/world/empty-quarter-first-light-2400.jpg 2400w" sizes="100vw" width="1600" height="1200" alt="Great dunes of the Rub’ al Khali, the Empty Quarter, with a single line of footprints crossing the sand" fetchpriority="high">
-    <figcaption>The Rub’ al Khali, the Empty Quarter</figcaption>
-  </figure>
-  <div class="hero__grid">
-    <div class="hero__copy">
-      <p class="lead">A four-book novel series about the far messengers — the trained carriers every people on earth once raised — and the tools they left behind for the rest of us.</p>
+<section class="praise" aria-label="Praise for Stone Breath">
+  <div class="wrap">
+    <p class="k">Praise for Stone Breath</p>
+    <div class="praise-grid">
+      <blockquote class="q1"><span class="mark">“</span><p>Guides readers toward a deeper sense of belonging, purpose-driven action, and the courage to live from inner knowing rather than fear.</p><cite>Emily Alicia Affolter, Ph.D.<span>Associate Dean of Doctoral Studies, Prescott College</span></cite></blockquote>
+      <blockquote class="q2"><span class="mark">“</span><p>Each chapter reminds us that the tools for endurance, belonging, and purpose are not lost, they are dormant. This book awakens them.</p><cite>Carmella Kahn, DrPH, MPH<span>College of Population Health, University of New Mexico</span></cite></blockquote>
+      <blockquote class="q3"><span class="mark">“</span><p>Stone Breath honors the Lithuanian thread — the forest, the songs, the endurance — with the precision of a native, not a tourist.</p><cite>Dainius Macikenas, PhD<span>Pharmaceutical executive, native Lithuanian</span></cite></blockquote>
     </div>
-    <div class="hero__side">
-      <div class="actions">
-        <a class="btn" href="/tools/">Take the practice <span aria-hidden="true">→</span></a>
-        <a class="arrow" href="#free">Five chapters free — read or listen <span aria-hidden="true">→</span></a>
-        <a class="arrow" href="https://payhip.com/b/AhH6r">Get <em>Stone Breath</em> <span aria-hidden="true">→</span></a>
-        <a class="arrow" href="https://books2read.com/u/4AEDdd" target="_blank" rel="noopener">Apple, Kobo &amp; bookstores <span aria-hidden="true">→</span></a>
+  </div>
+</section>
+<div class="todayline"><div class="wrap"><span class="k">Today’s line</span><q id="tl-q">The crossing isn’t made out there. It’s made before.</q><span id="tl-w" class="meta">Nalu · The Far Messengers</span></div></div>
+<div class="creds"><div class="wrap"><span>MBA</span><span>PhD candidate in human performance and resilience, Prescott College</span><span>The only Native American Lithuanian in NAU’s College of Business Hall of Fame</span><span>Centennial Alumni Award, Northern Arizona University</span><span>Faculty, 1440 Multiversity</span><span>In Barnes &amp; Noble, Apple Books, Kobo, Bookshop.org and libraries worldwide</span><span>Paperbacks of Stone Breath and The Council Fire coming</span></div></div>
+
+<main class="wrap" id="books">
+  <div class="front">
+    <aside class="index">
+      <p class="k">In this edition</p>
+      <ol>
+        <li><a href="#stone-breath"><b><span class="num">I</span>Stone Breath</b><span>Book One. Sedona, Lithuania, Kyoto, the Alps.</span></a></li>
+        <li><a href="#council-fire"><b><span class="num">II</span>The Council Fire</b><span>Book Three. Twelve keepers, one pact.</span></a></li>
+        <li><a href="#far-messengers"><b><span class="num">III</span>The Far Messengers</b><span>Book Four. Seven days in a valley where the ice used to be.</span></a></li>
+        <li><a href="/features/tonas-and-austeja/"><b><span class="num">★</span>Tonas and Austėja</b><span>Feature: the couple at the heart of Stone Breath.</span></a></li>
+        <li><a href="#take"><b><span class="num">IV</span>What you take from them</b><span>Nine tools, three books, begin tonight.</span></a></li>
+        <li><a href="#free"><b><span class="num">V</span>Five chapters, free</b><span>Read them, or press play.</span></a></li>
+        <li><a href="#author"><b><span class="num">VI</span>The author</b><span>Raised on Big Mountain. Three traditions.</span></a></li>
+      </ol>
+    </aside>
+
+    <article class="lead" id="stone-breath">
+      <p class="k">Book One · Out now at Barnes &amp; Noble and stores worldwide · Paperback coming</p>
+      <h2>Stone Breath</h2>
+      <p class="deck">Keep a stone in your hand while you read. The practice has already started.</p>
+      <p class="byline meta">By Tony Skrelūnas · A story of remembering, and what the ancestors left us</p>
+      <div class="lead-art">
+        <figure style="margin:0"><img src="/assets/img/stone-breath-cover.jpg" width="900" height="1350" alt="The cover of Stone Breath: a hand holding a smooth stone by falling water"><figcaption>The cover is the author’s own photograph.</figcaption></figure>
+        <figure style="margin:0"><img src="/assets/img/austeja.jpg" width="700" height="866" alt="Austėja, from Stone Breath"><figcaption>Austėja, who runs the ridge before dawn.</figcaption></figure>
       </div>
-      <p class="hero__note">The practice is written out in full on this site, free &mdash; the same way it is printed in the front of the books, before the story starts. Books One, Three and Four are out now; <em>Stone Breath</em> is in <a href="https://books2read.com/u/4AEDdd" target="_blank" rel="noopener">worldwide distribution</a>, and <a href="#free">five chapters are free to read and to hear here</a>.</p>
-    </div>
-  </div>
-  <!-- ================= PROOF ================= -->
-  <div class="proof">
-    <div class="wrap proof__in">
-      <p class="proof__i"><b>4</b> Books in the arc</p>
-      <p class="proof__i"><b>3</b> Out now</p>
-      <p class="proof__i"><b>3</b> Traditions braided</p>
-      <p class="proof__i"><b>22</b> Tools woven in</p>
-      <p class="proof__i"><a href="#free" style="color:inherit;text-decoration:none"><b>5</b> Chapters free</a></p>
-    </div>
-  </div>
-</section>
-
-<!-- ================= THE SHELF: every book together (11/22) ================= -->
-<section class="sec shelf" aria-labelledby="shelf-h">
-  <div class="wrap">
-    <h2 id="shelf-h" class="shelf__h">The books</h2>
-    <ul class="shelf__row" role="list">
-      <li><a href="/series/stone-breath/"><img src="/assets/img/stone-breath-cover.jpg" width="900" height="1350" alt="Cover of Stone Breath"><span class="shelf__t">Stone Breath</span><span class="shelf__d">A man who has everything, and a woman already whole.</span></a></li>
-      <li><a href="/series/"><img src="/assets/img/unlost-code-cover.jpg" width="820" height="1230" alt="Cover of The Unlost Code: Finding Your Way Back"><span class="shelf__t">The Unlost Code</span><span class="shelf__d">Finding Your Way Back. Book Two, coming.</span></a></li>
-      <li><a href="/series/the-council-fire/"><img src="/assets/img/council-fire-cover.jpg?v=20261111" alt="Cover of The Council Fire"><span class="shelf__t">The Council Fire</span><span class="shelf__d">Twelve keepers, and a pact for those who come after.</span></a></li>
-      <li><a href="/series/the-far-messengers/"><img src="/assets/img/far-messengers-cover.jpg" width="820" height="1230" alt="Cover of The Far Messengers"><span class="shelf__t">The Far Messengers</span><span class="shelf__d">Seven days, one stage, the oldest human knowledge.</span></a></li>
-      <li><a href="#the-reader"><img src="/assets/img/living-as-a-far-messenger-cover.jpg" width="1000" height="1491" alt="Cover of Living as a Far Messenger"><span class="shelf__t">Living as a Far Messenger</span><span class="shelf__d">The practice, distilled for leaders.</span></a></li>
-    </ul>
-  </div>
-</section>
-<style>
-.shelf{padding-block:clamp(2.5rem,1.6rem + 3vw,5rem)}
-.shelf__h{font-size:clamp(1.8rem,1.3rem + 2vw,3rem);margin-bottom:clamp(1.2rem,1rem + 1vw,2rem)}
-.shelf__row{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(1rem,.6rem + 1.6vw,2.2rem)}
-.shelf__row a{display:block;text-decoration:none;color:var(--forest)}
-.shelf__row img{width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:3px;box-shadow:0 10px 28px rgba(40,43,31,.22);transition:transform .4s var(--ease)}
-.shelf__row a:hover img{transform:translateY(-4px)}
-.shelf__t{display:block;margin-top:.9rem;font-family:var(--display);font-weight:800;font-size:1.08rem;line-height:1.15;color:var(--juniper);letter-spacing:-.01em}
-.shelf__d{display:block;margin-top:.35rem;font-size:.94rem;line-height:1.45;color:var(--olive)}
-@media(max-width:760px){.shelf__row{grid-template-columns:repeat(2,1fr)}.shelf__t{font-size:1rem}.shelf__d{font-size:.88rem}}
-</style>
-
-<!-- ================= THE WORLD OF THE BOOKS (Tony, 11/11) ================= -->
-<section class="sec worldband" aria-labelledby="worldband-h">
-  <div class="wrap">
-    <div class="worldband__head"><p class="hero__kicker" style="margin:0">The world of the books</p><h2 id="worldband-h">Dunes, forests, lakes and oceans — and the people who crossed them.</h2></div>
-    <ul class="worldband__grid" role="list">
-      <li><figure class="wb"><img src="/assets/world/salt-caravan-at-dusk-600.jpg" srcset="/assets/world/salt-caravan-at-dusk-600.jpg 600w, /assets/world/salt-caravan-at-dusk-1000.jpg 1000w" sizes="(min-width:860px) 31vw, 48vw" width="1000" height="1250" alt="A camel caravan crossing the dunes of Erg Chigaga, Morocco" loading="lazy" style="object-position:50% 50%"><figcaption><span class="wb__t">Dunes</span><span class="wb__s">The far messengers of the deserts</span></figcaption></figure></li>
-      <li><figure class="wb"><img src="/assets/world/lithuania-forest-road-900.jpg" width="900" height="1200" alt="A sandy road through tall pine forest in Lithuania" loading="lazy" style="object-position:50% 50%"><figcaption><span class="wb__t">Forests</span><span class="wb__s">Lithuania, pine and birch</span></figcaption></figure></li>
-      <li><figure class="wb"><img src="/assets/world/racing-scull-from-above-600.jpg" srcset="/assets/world/racing-scull-from-above-600.jpg 600w, /assets/world/racing-scull-from-above-1000.jpg 1000w" sizes="(min-width:860px) 31vw, 48vw" width="1000" height="800" alt="A single racing scull from above on dark green water" loading="lazy" style="object-position:50% 50%"><figcaption><span class="wb__t">Lakes</span><span class="wb__s">The racing shell</span></figcaption></figure></li>
-      <li><figure class="wb"><img src="/assets/world/navigator-at-the-bow-at-dawn-600.jpg" width="600" height="750" alt="The float of an outrigger canoe on calm water at sunset, from Tony Skrelūnas’s own race photos" loading="lazy" style="object-position:50% 50%"><figcaption><span class="wb__t">Oceans</span><span class="wb__s">The wayfinders</span></figcaption></figure></li>
-      <li><figure class="wb"><img src="/assets/world/mountaineer-on-a-snow-slope-600.jpg" srcset="/assets/world/mountaineer-on-a-snow-slope-600.jpg 600w, /assets/world/mountaineer-on-a-snow-slope-1000.jpg 1000w" sizes="(min-width:860px) 31vw, 48vw" width="1000" height="1250" alt="Two roped climbers on a snowy rock ridge, cloud blowing across the peak above them" loading="lazy" style="object-position:50% 50%"><figcaption><span class="wb__t">Mountains</span><span class="wb__s">Snow, wind and the high passes</span></figcaption></figure></li>
-      <li><figure class="wb"><img src="/assets/world/tony-in-the-circle-1440-900.jpg" width="900" height="506" alt="Tony Skrelūnas in his cowboy hat, laughing in a circle of chairs around a fire pit" loading="lazy" style="object-position:52% 50%"><figcaption><span class="wb__t">The council</span><span class="wb__s">Sitting in the circle</span></figcaption></figure></li>
-      <li><figure class="wb"><img src="/assets/world/trail-runner-in-fog-600.jpg" srcset="/assets/world/trail-runner-in-fog-600.jpg 600w, /assets/world/trail-runner-in-fog-1000.jpg 1000w" sizes="(min-width:860px) 31vw, 48vw" width="1000" height="1250" alt="A runner on a forest trail in low evening sun, from Tony Skrelūnas’s own race photos" loading="lazy" style="object-position:50% 50%"><figcaption><span class="wb__t">The runners</span><span class="wb__s">Miles on the mountain trail</span></figcaption></figure></li>
-      <li><figure class="wb"><img src="/assets/world/woman-carries-firewood-up-a-mountain-path-600.jpg" srcset="/assets/world/woman-carries-firewood-up-a-mountain-path-600.jpg 600w, /assets/world/woman-carries-firewood-up-a-mountain-path-1000.jpg 1000w" sizes="(min-width:860px) 31vw, 48vw" width="1000" height="1250" alt="Porters carrying heavy loads over the rocks on the trail near Lobuche, Nepal" loading="lazy" style="object-position:50% 50%"><figcaption><span class="wb__t">Carrying</span><span class="wb__s">What a people needs, on one back</span></figcaption></figure></li>
-      <li><figure class="wb"><img src="/assets/world/grandmother-places-a-stone-in-a-girls-hand-600.jpg" width="600" height="750" alt="A hand holding small smooth stones taken from a creek" loading="lazy" style="object-position:50% 50%"><figcaption><span class="wb__t">Families</span><span class="wb__s">Stones from the creek, to pass on</span></figcaption></figure></li>
-      <li><figure class="wb wb--three"><div class="wb__cell"><img src="/assets/img/tony-author.jpg" width="640" height="787" alt="Tony Skrelūnas with his grandfather on a bench" loading="lazy" style="object-position:50% 30%"></div><div class="wb__cell"><img src="/assets/world/song-festival-1937-kaunas-600.jpg" width="600" height="480" alt="Women in folk dress at the 1937 Song Festival in Kaunas, Lithuania" loading="lazy"></div><div class="wb__cell"><img src="/assets/world/knife-maker-kyoto-600.jpg" width="600" height="480" alt="An elderly craftsman at work at his counter in Kyoto" loading="lazy"></div><figcaption><span class="wb__t">Elders</span><span class="wb__s">Diné · Lithuanian · Japanese</span></figcaption></figure></li>
-      <li><figure class="wb"><img src="/assets/world/elder-in-the-lit-doorway-600.jpg" srcset="/assets/world/elder-in-the-lit-doorway-600.jpg 600w, /assets/world/elder-in-the-lit-doorway-1000.jpg 1000w" sizes="(min-width:860px) 31vw, 48vw" width="1000" height="1250" alt="A small mountain hut with lit windows at nightfall, Talkeetna Mountains, Alaska" loading="lazy" style="object-position:45% 50%"><figcaption><span class="wb__t">Home</span><span class="wb__s">The lit window</span></figcaption></figure></li>
-      <li><figure class="wb"><img src="/assets/world/oak-creek-canyon-autumn-600.jpg" srcset="/assets/world/oak-creek-canyon-autumn-600.jpg 600w, /assets/world/oak-creek-canyon-autumn-1000.jpg 1000w" sizes="(min-width:860px) 31vw, 48vw" width="1000" height="800" alt="Oak Creek Canyon from above in autumn, red cliffs and forest, Sedona" loading="lazy" style="object-position:50% 50%"><figcaption><span class="wb__t">Sedona &amp; Oak Creek</span><span class="wb__s">Where Stone Breath begins</span></figcaption></figure></li>
-    </ul>
-    <p style="margin:.8rem 0 0;font-size:.72rem;opacity:.6;line-height:1.5">Oceans, The runners and Families are from Tony Skrelūnas’s own photos. Other photographs via Wikimedia Commons and Unsplash: Dunes, Sergey Pesterev (<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener" target="_blank" style="color:inherit">CC BY-SA 4.0</a>); Carrying, Niklassletteland (<a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="license noopener" target="_blank" style="color:inherit">CC BY-SA 3.0</a>); Home, Paxson Woelber (<a href="https://creativecommons.org/licenses/by/2.0/" rel="license noopener" target="_blank" style="color:inherit">CC BY 2.0</a>).</p>
-  </div>
-</section>
-
-<!-- ================= THE BOOK IS THE HERO ================= -->
-<section class="sec" id="stone-breath">
-  <div class="wrap">
-    <div class="slug"><span>Book One</span><span>01</span></div>
-    <div class="stage rv" data-book="/series/stone-breath/">
-      <div class="stage__art">
-        <a class="cover-link" href="/series/stone-breath/">
-          <img class="cover" src="/assets/img/stone-breath-cover.jpg" width="900" height="1350" alt="Cover of Stone Breath, Book One of The Ancestral Watch by Tony Skrelūnas">
-        </a>
+      <div class="cols">
+        <p class="drop">Tonas Yazzie, raised by his Diné great-grandmother on Big Mountain to run with a stone in his hand, now leads a consultancy on four continents. When his Lithuanian grandfather dies, Tonas carries a book of songs, once smuggled across a guarded border, home to a village in the Lithuanian forest. There he meets Austėja, who runs the ridge before dawn and records the old songs, and Ona, who kept his grandfather’s letters for fifty years. A roof falls, the village gathers, and Tonas must decide whether to stay. Then come Kyoto, Arizona and a hundred miles through the Swiss Alps.</p>
+        <p>From the red rock canyons of Sedona to a temple garden in Kyoto, this is ancestral storytelling, with twenty-two tools from three peoples inside it: Diné, Lithuanian and Japanese.</p>
+        <p class="pull">“A stone you keep is only a rock. A stone you pass is a covenant.”<span class="meta" style="display:block;margin-top:6px;font-style:normal">Chapter 20 · The Oak at Dusk</span></p>
+        <p><b>Who it’s for:</b> executives, coaches and athletes, anyone who performs in public, and anyone who has everything and feels something missing.</p>
+        <p>Read it as a story. Take one tool. Pass it on.</p>
       </div>
-      <div class="stage__body">
-        <p class="stage__meta">Book One <span class="pill pill--now">Out now</span></p>
-        <h2><a href="/series/stone-breath/">Stone Breath</a></h2>
-        <p class="stage__sub">A Story of Remembering — and What the Ancestors Left Us</p>
-        <p>A Diné man arrives in a Lithuanian village carrying his grandfather’s book wrapped in a storm-pattern blanket — and a life that looks like success and feels like nothing.</p>
-        <p>There he meets Austėja, a mountain runner who hands him back exactly what his own great-grandmother taught him — in another language, on the other side of the world. It ends on a hundred-mile night race across a high Alpine pass.</p>
-        <ul class="specs">
-          <li>~83,000 words</li><li>Three parts</li><li>22 tools inside</li><li>$16.99 direct</li>
-        </ul>
-        <div class="actions">
-          <a class="btn" href="https://payhip.com/b/AhH6r">Get the book <span aria-hidden="true">→</span></a>
-          <a class="arrow" href="https://books2read.com/u/4AEDdd" target="_blank" rel="noopener">Apple, Kobo &amp; bookstores <span aria-hidden="true">&rarr;</span></a>
-          <a class="arrow" href="/series/stone-breath/">What’s inside <span aria-hidden="true">→</span></a>
-          <a class="arrow" href="/read/stone-breath/">Read or listen to chapter one, free <span aria-hidden="true">→</span></a>
-          <a class="arrow" href="https://ancestralpeaks.com/stone-breath/listen/">Hear the whole book <span aria-hidden="true">→</span></a>
-          <a class="arrow" href="/edition/stone-breath/">The Immersive Edition <span aria-hidden="true">→</span></a>
+      <div class="btns">
+        <a class="btn solid" href="https://payhip.com/b/AhH6r">Get the book · $16.99</a>
+        <a class="btn" href="https://www.barnesandnoble.com/w/stone-breath-tony-skrelunas/1151575743?ean=2940196934322">Barnes &amp; Noble</a>
+        <a class="btn" href="https://books2read.com/u/4AEDdd">Apple, Kobo &amp; more</a>
+        <a class="btn" href="/read/stone-breath/">Read chapter one free</a>
+        <a class="btn" href="/edition/stone-breath/">The Immersive Edition</a>
+      </div>
+    </article>
+
+    <aside class="side">
+      <p class="k">The books</p>
+      <a class="book" href="#stone-breath"><img src="/assets/img/stone-breath-cover.jpg" alt="Stone Breath cover" width="900" height="1350"><div><b>Stone Breath</b><span>A Diné man, a Lithuanian village, and a hundred-mile night in the Alps.</span><em>Book One · Out now</em></div></a>
+      <a class="book" href="#shelves"><img src="/next/art/unlost-code-cover.jpg" alt="The Unlost Code cover" width="820" height="1230"><div><b>The Unlost Code</b><span>Finding Your Way Back.</span><em>Book Two · Coming</em></div></a>
+      <a class="book" href="#council-fire"><img src="/assets/img/council-fire-cover.jpg" alt="The Council Fire cover" width="820" height="1230"><div><b>The Council Fire</b><span>Twelve keepers, and a pact for those who come after.</span><em>Book Three · Out now</em></div></a>
+      <a class="book" href="#far-messengers"><img src="/assets/img/far-messengers-cover.jpg" alt="The Far Messengers cover" width="820" height="1230"><div><b>The Far Messengers</b><span>Seven days, one stage, the oldest human knowledge.</span><em>Book Four · Out now</em></div></a>
+      <a class="book" href="#reader"><img src="/assets/img/living-as-a-far-messenger-cover.jpg" alt="Living as a Far Messenger cover" width="1000" height="1491"><div><b>Living as a Far Messenger</b><span>The practice, distilled for leaders.</span><em>The Executive Reader · $35</em></div></a>
+      <div style="margin-top:20px"><span class="adlabel">Advertisement</span>
+      <a class="ad ad-red" href="https://ancestralpeaks.com"><span class="k">Ancestral Peaks</span><h4>Rest first.</h4><p>Nothing is asked of you here.</p><span style="display:block;margin:8px auto 10px;max-width:220px;border-radius:18px;overflow:hidden;aspect-ratio:9/16;box-shadow:0 10px 24px rgba(23,19,15,.3)"><video src="/next/art/peaks/app-how-it-works-clean-540x960.mp4" poster="/next/art/peaks/app-how-it-works-poster.jpg" muted autoplay loop playsinline preload="metadata" aria-label="How the Ancestral Peaks app works" style="width:100%;height:100%;object-fit:cover;display:block"></video></span><p>A stone in the hand, a counted breath, and a story each morning. First Light: two minutes before the phone, in your inbox at 5:30.</p><span class="cta">Come in</span><span class="url">ancestralpeaks.com</span></a><a href="https://ancestralpeaks.com/welcome/" style="display:block;margin-top:8px;text-align:center;font:700 .72rem/1.3 'Hanken Grotesk',Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--red)">▶ Watch the welcome, 3 min</a></div>
+    </aside>
+  </div>
+
+  <div class="row2">
+    <article id="council-fire">
+      <p class="k">Book Three · Out now at Barnes &amp; Noble · Paperback coming</p>
+      <h2>The Council Fire</h2>
+      <p class="deck">Everyone can feel it. Here is how a people crosses a breaking world.</p>
+      <div class="story-art">
+        <img class="cover" src="/assets/img/council-fire-cover.jpg" alt="The Council Fire cover: the author’s New Year’s fire, a cream band and a boat" width="820" height="1230">
+        <div>
+          <p style="margin-top:0">Twelve keepers on six continents have never met. In a German coal valley, a water keeper tends pumps that must run forever. A seed keeper carries her potatoes up the Andes ahead of the heat. A Diné woman means to own the sun over her land, not rent it. As the seasons slip, letters their grandparents began bring all twelve to one fire on a Lithuanian hill. There they build a council that asks one question of everything.</p>
         </div>
       </div>
-    </div>
-    <div class="praise rv">
-      <p>“Guides readers toward a deeper sense of belonging, purpose-driven action, and the courage to live from inner knowing rather than fear.”
-        <cite>Emily Alicia Affolter, PhD · Prescott College</cite></p>
-      <p>&ldquo;Each chapter reminds us that the tools for endurance, belonging, and purpose are not lost, they are dormant. This book awakens them.&rdquo;
-        <cite>Carmella Kahn, DrPH, MPH &middot; University of New Mexico</cite></p>
-      <p>&ldquo;Honors the Lithuanian thread &mdash; the forest, the songs, the endurance &mdash; with the precision of a native, not a tourist.&rdquo;
-        <cite>Dainius Macikenas, PhD &middot; native Lithuanian</cite></p>
-    </div>
-  </div>
-</section>
-
-<!-- ================= THE OPENING ================= -->
-<section class="sec sec--panel">
-  <div class="wrap">
-    <div class="slug"><span>From the opening pages</span><span>02</span></div>
-    <div class="opening">
-      <figure class="ph ph--3x4 rv">
-        <img src="/assets/world/lithuania-forest-river-900.jpg" srcset="/assets/world/lithuania-forest-river-900.jpg 900w, /assets/world/lithuania-forest-river-1200.jpg 1200w" sizes="(min-width:860px) 40vw, 100vw" width="1200" height="1600" alt="A small river winding through green forest in Lithuania" loading="lazy">
-        <figcaption>A forest river, Lithuania</figcaption>
-      </figure>
-      <div>
-        <div class="excerpt rv">
-          <p>He came off the small plane into a green he had no word for. His country was red — red rock, red dust, a sky so wide it made a person quiet. This place folded close and dripped: pine and black earth and a river somewhere, always a river.</p>
-          <p>She was waiting by an old car, and the first thing he noticed was that she was not waiting the way people wait. She simply stood, whole, a rough piece of amber at her throat catching what light there was. When she looked at him she did not look him over. She looked at him the way his great-grandmother used to, from ten thousand miles and a whole life away, and something in his chest that had been clenched for twenty years let go a quarter of an inch.</p>
-          <p>“You’ve come a long way,” she said. “You look like a man who has been running.” It was not a question, and it was not about the trail.</p>
-        </div>
-        <div class="actions">
-          <a class="arrow arrow--lg" href="/read/">Keep reading — the whole chapter, free <span aria-hidden="true">→</span></a>
+      <p>The stakes are plain: what a people knows can skip one generation and still be picked up. Not two. A novel a family can read aloud by a fire, and a book a team or a town can run its meetings by.</p>
+      <p class="pull">“We are not inventing a new economy. We are remembering an old one, and we are not the first to remember it.”</p>
+      <p class="meta">Early review: “A diagnosis and a remedy, a warning and a map — offered in the form that lasts: as story.”</p>
+      <div class="btns">
+        <a class="btn solid" href="https://payhip.com/b/GB2eg">Get the book</a>
+        <a class="btn" href="https://www.barnesandnoble.com/w/the-council-fire-tony-skrelunas/1152151487">Barnes &amp; Noble</a>
+        <a class="btn" href="https://books2read.com/u/2XLQM7">Apple, Kobo &amp; more</a>
+        <a class="btn" href="/read/the-council-fire/">Read the opening free</a>
+        <a class="btn" href="/the-record/">The record: the Cascade, the Pact, the Evenings</a>
+      </div>
+    </article>
+    <article id="far-messengers">
+      <p class="k">Book Four · Out now at Barnes &amp; Noble</p>
+      <h2>The Far Messengers</h2>
+      <p class="deck">Not everyone sent arrives, in these years.</p>
+      <div class="story-art">
+        <img class="cover" src="/assets/img/far-messengers-cover.jpg" alt="The Far Messengers cover: people on a shore facing the sea at dusk" width="820" height="1230">
+        <div>
+          <p style="margin-top:0">Two hundred and forty people reach a valley in Switzerland where the ice used to be, for the last such gathering. Two have been invited by name: Rasa, a song keeper from a forest country on the Baltic, and Nalu, a navigator who can find an island he cannot see by lying in the hull of a canoe and reading the swell through his back. They have never met.</p>
         </div>
       </div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= THE READING ROOM ================= -->
-<section class="ed-room" id="reading-room" aria-labelledby="reading-room-h">
-  <div class="ed-room__in">
-    <div>
-      <p class="ed-room__k">The Reading Room · By Lamplight</p>
-      <h2 id="reading-room-h">Read <em>Stone Breath</em> by lamplight.</h2>
-      <p>The first chapter of <em>Stone Breath</em>, read aloud in a room lit by one lamp: press the lamp, and the words warm in its light as the reading goes.</p>
-      <a class="ed-room__go" href="/lamplight/">Read it by lamplight <span aria-hidden="true">→</span></a>
-    </div>
-    <figure class="ed-room__cover">
-      <img src="/assets/img/stone-breath-cover.jpg" width="900" height="1350" alt="Cover of Stone Breath, Book One of The Ancestral Watch" loading="lazy">
-    </figure>
-  </div>
-</section>
-
-<!-- ================= STATEMENT BAND ================= -->
-<section class="state state--top">
-  <figure class="ph">
-    <img src="/assets/world/alps-headlamp-before-dawn-900.jpg" srcset="/assets/world/alps-headlamp-before-dawn-900.jpg 900w, /assets/world/alps-headlamp-before-dawn-1600.jpg 1600w" sizes="100vw" width="1600" height="900" alt="" style="object-position:38% 50%" aria-hidden="true" loading="lazy">
-  </figure>
-  <div class="wrap state__in rv">
-    <p class="pull">For anyone who feels something missing. For anyone who wants <em>more</em>.</p>
-    <cite>Who these books are for</cite>
-    <p style="margin:.9rem 0 0;font-size:.72rem;opacity:.6;letter-spacing:.02em">Photograph: Jérémy Sauterel, <a href="https://creativecommons.org/licenses/by/2.0/" rel="license noopener" target="_blank" style="color:inherit">CC BY 2.0</a>, via Wikimedia Commons</p>
-  </div>
-</section>
-
-<!-- ================= THE PREMISE ================= -->
-<section class="sec" id="premise">
-  <div class="wrap">
-    <div class="slug"><span>The premise</span><span>03</span></div>
-    <div class="premise">
-      <p class="statement rv">Every people on earth once raised <em>far messengers</em>.</p>
-      <div class="rv">
-        <p class="lead">Trained carriers who crossed deadly ground with what their people needed — and arrived whole. Not broken by the distance. Not emptied by the errand. The runners of the long roads, the wayfinders who held a thousand miles of ocean in their bodies, the keepers of songs and seed and law.</p>
-        <p class="punch">The tools were never lost. They were only set down. They can be picked back up.</p>
+      <p>For seven days they answer the question beneath every other question: how does a people cross a breaking world and arrive still a people?</p>
+      <p class="pull">“The crossing isn’t made out there. It’s made before.”</p>
+      <figure style="margin:0 0 6px"><img class="spot" src="/next/art/fm/voyaging-canoe.jpg" alt="Drawing: a voyaging canoe under sail"></figure>
+      <div class="btns">
+        <a class="btn solid" href="https://payhip.com/b/GQ9iA">Get the book</a>
+        <a class="btn" href="https://www.barnesandnoble.com/w/the-far-messengers-tony-skrelunas/1152151559">Barnes &amp; Noble</a>
+        <a class="btn" href="https://books2read.com/u/BexVwO">Apple, Kobo &amp; more</a>
+        <a class="btn" href="/read/the-far-messengers/">Read the opening free</a>
+        <a class="btn" href="/edition/the-far-messengers/">The Immersive Edition</a>
       </div>
-      <figure class="ph ph--3x4 rv">
-        <img src="/assets/world/lithuania-forest-road-900.jpg" srcset="/assets/world/lithuania-forest-road-900.jpg 900w, /assets/world/lithuania-forest-road-1200.jpg 1200w" sizes="(min-width:860px) 25vw, 100vw" width="1200" height="1600" alt="A sandy road running straight through tall pine forest in Lithuania" loading="lazy">
-        <figcaption>A forest road, Lithuania</figcaption>
-      </figure>
-    </div>
+    </article>
   </div>
-</section>
-
-<!-- ================= BOOK THREE ================= -->
-<section class="sec sec--panel" id="council-fire">
-  <div class="wrap">
-    <div class="slug"><span>Book Three</span><span>04</span></div>
-    <div class="stage stage--inset rv" data-book="/series/the-council-fire/">
-      <div class="inset">
-        <figure class="ph">
-          <img src="/assets/look/council-fire-new-years-fire-900.jpg" srcset="/assets/look/council-fire-new-years-fire-900.jpg 900w, /assets/look/council-fire-new-years-fire-1073.jpg 1073w" sizes="(min-width:860px) 50vw, 100vw" width="1073" height="1600" alt="A fire in a ring of stones at night, paper lanterns standing in a circle around it" loading="lazy">
-          <figcaption>A fire on New Year’s Eve · photograph by Tony Skrelūnas</figcaption>
-        </figure>
-      </div>
-      <div class="stage__body">
-        <p class="stage__meta">Book Three <span class="pill pill--now">Out now</span></p>
-        <h2><a href="/series/the-council-fire/">The Council Fire</a></h2>
-        <p class="stage__sub">The original instructions for the world we rebuild.</p>
-        <p>Twelve keepers from twelve peoples — each raised by a nation that has already lived through the end of a world — sit down around one small fire they made on purpose. They carry their traditions’ tested tools through a global unraveling, and set a pact so their descendants can find each other again.</p>
-        <p>Part story, part working manual: a four-capital ledger, a governance architecture, and a hundred-year healing path.</p>
-        <ul class="specs">
-          <li> ~110,000 words </li><li>Four parts</li><li>41-entry glossary</li><li>$20 direct</li>
-        </ul>
-        <div class="actions">
-          <a class="btn" href="https://payhip.com/b/GB2eg">Get the book <span aria-hidden="true">→</span></a>
-          <a class="arrow" href="/series/the-council-fire/">What’s inside <span aria-hidden="true">→</span></a>
-          <a class="arrow" href="/read/the-council-fire/">Read or listen to the opening, free <span aria-hidden="true">→</span></a>
-          <a class="arrow" href="/read/the-council-fire/the-cascade/">The Cascade, free <span aria-hidden="true">→</span></a>
-        </div>
-      </div>
+  <div style="margin-top:30px"><span class="adlabel">Advertisement</span>
+  <a class="ad ad-amm" href="https://tribeawaken.com/magazine/"><div><div class="mh">Abundance Mindset Magazine</div><div class="tag">Good news, chosen as medicine.</div></div><div><p>Every morning Tony Skrelūnas and his team read the world and keep what is worth carrying: people around the world building, healing, and remembering. Come back tomorrow; the fire has been tended.</p><p class="eds">Free, every morning · English · Español · 日本語 · Lietuvių · India</p><span class="cta">Read this morning’s edition</span></div></a></div>
+  <section class="features" aria-label="Features">
+    <p class="k">Features</p>
+    <div class="feat-grid">
+      <a class="feat" href="/features/tonas-and-austeja/"><img src="/next/art/couple/the-oak.jpg" alt="Tonas and Austėja at a great oak at sunset" loading="lazy"><p class="k">Inside Stone Breath</p><h3>She Stayed. He Carried the Songs Home.</h3><p>A Diné and Lithuanian consultant carries a smuggled book of songs to Lithuania and meets a woman who was already whole when he got there.</p></a>
+      <a class="feat" href="/features/the-far-messengers/"><img src="/assets/world/navigator-at-the-bow-at-dawn-600.jpg" alt="An outrigger canoe at sunset" loading="lazy"><p class="k">Inside The Far Messengers</p><h3>He Reads the Swell. She Holds Her Line.</h3><p>In a Swiss valley where the ice used to be, a song keeper and a navigator spend seven days asking what arrives on the other side.</p></a>
+      <a class="feat" href="/the-record/"><img src="/assets/img/wc/cf-fire-nye-wide-1000.jpg" alt="A fire in a ring of stones at night" loading="lazy"><p class="k">The Council Fire · The record</p><h3>The Record, Kept for Seven Generations</h3><p>The canon in order, the Cascade in the twelve keepers’ own voices, the Pact, and the twenty-six Evenings.</p></a>
+      <a class="feat" href="/features/the-council-fire/"><img src="/assets/places/the-council-fire/ugne-kernave-hillforts-1000.jpg" alt="The hill forts of Kernavė in summer" loading="lazy"><p class="k">Inside The Council Fire</p><h3>Twelve Keepers, One Fire, and One Question for Everything</h3><p>Twelve keepers from six continents gather at a solstice fire and remember how a people crosses hard ground, and rebuilds.</p></a>
+      <a class="feat" href="/features/immersive-editions/"><img src="/next/art/couple/austeja-ridge.jpg" alt="Austėja on a forest ridge before sunrise" loading="lazy"><p class="k">A new way to read</p><h3>The Books That Light Up as You Hear Them</h3><p>The Immersive Editions of Stone Breath and The Far Messengers: hear the whole book and read it at once, every tool beside it.</p></a>
+      <a class="feat" href="/features/ancestral-peaks/"><img src="/next/art/peaks/app-in-hand-16x9.jpg" alt="A hand holding up a phone with the Ancestral Peaks app open, a fire behind" loading="lazy"><p class="k">The practice behind the books</p><h3>Before the Phone, a Stone and a Counted Breath</h3><p>Ancestral Peaks is where the tools of the novels are practiced, two minutes each weekday before the phone.</p></a>
     </div>
+  </section>
+  <div class="ad-pair">
+    <div><span class="adlabel">Advertisement</span><a class="ad ad-im" href="/edition/the-far-messengers/"><span class="k">The Immersive Editions</span><h4>Hear it. Read it. At once.</h4><p>The whole book, the words lighting as they are read, with every tool, reading-group pages and study sheets beside it.</p><div class="prices"><span>Stone Breath $29</span><span>The Far Messengers $36</span></div><span class="cta">See the editions</span><span class="url">ancestralwatch.com/edition</span></a></div>
+    <div><span class="adlabel">Advertisement</span><a class="ad" href="https://tribeawaken.com/keynotes/"><span class="k">Keynotes &amp; talks</span><h4>The far messengers, told in the room.</h4><p>Keynotes, commencements and workshops with Tony Skrelūnas, told as a story, the way it was always carried. No slides.</p><p>He gave the PhD commencement address at Prescott College in 2025.</p><span class="cta">Bring the talk to your room</span><span class="url">tribeawaken.com/keynotes</span></a></div>
   </div>
-</section>
-
-<!-- ================= BOOK FOUR ================= -->
-<section class="sec" id="far-messengers">
-  <div class="wrap">
-    <div class="slug"><span>Book Four</span><span>05</span></div>
-    <div class="stage stage--flip rv" data-book="/series/the-far-messengers/">
-      <div class="stage__art">
-        <a class="cover-link" href="/series/the-far-messengers/">
-          <img class="cover" src="/assets/img/far-messengers-cover.jpg" width="820" height="1230" alt="Cover of The Far Messengers, Book Four of The Ancestral Watch by Tony Skrelūnas: five keepers on the shore watch a little red sail out on the dark water" loading="lazy">
-        </a>
-      </div>
-      <div class="stage__body">
-        <p class="stage__meta">Book Four <span class="pill pill--now">Out now</span></p>
-        <h2><a href="/series/the-far-messengers/">The Far Messengers</a></h2>
-        <p class="stage__sub">A record of seven days at the World Congress on Human Continuity.</p>
-        <p>In the first week of September, two hundred and forty people reach a valley in Switzerland where the ice used to be. Two are invited by name: Rasa Vaitkutė, a song keeper from the Baltic, and Nalu Kealoha-Nakamura, a navigator of the great ocean. For seven days they answer the question beneath every other question: how does a people cross a breaking world and arrive still a people?</p>
-        <p>The stone in the hand and the counted breath, taught plainly enough to begin tonight. At the back, seven pieces cut to the size of a voice for reading aloud, and the Seven Disciplines of the far messenger.</p>
-        <ul class="specs">
-          <li> ~67,000 words </li><li>Seven days</li><li>For reading aloud</li><li>$20 direct</li>
-        </ul>
-        <div class="actions">
-          <a class="btn" href="https://payhip.com/b/GQ9iA">Get the book <span aria-hidden="true">→</span></a>
-          <a class="arrow" href="/series/the-far-messengers/">What’s inside <span aria-hidden="true">→</span></a>
-          <a class="arrow" href="/read/the-far-messengers/">Read or listen to the opening, free <span aria-hidden="true">→</span></a>
-          <a class="arrow" href="https://ancestralpeaks.com/far-messengers/">Hear the whole book <span aria-hidden="true">→</span></a>
-          <a class="arrow" href="/edition/the-far-messengers/">The Immersive Edition <span aria-hidden="true">→</span></a>
-          <a class="arrow" href="/series/the-far-messengers/#film">Watch a taste of the film: <em>They Were the Vessel</em> · 1 min <span aria-hidden="true">→</span></a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= THE SERIES ================= -->
-<section class="sec sec--panel">
-  <div class="wrap">
-    <div class="slug"><span>The series</span><span>06</span></div>
-    <figure class="ph ph--wide rv">
-      <img src="/assets/world/open-water-outrigger-900.jpg" srcset="/assets/world/open-water-outrigger-900.jpg 900w, /assets/world/open-water-outrigger-1600.jpg 1600w" sizes="(min-width:1440px) 1380px, 100vw" width="1600" height="900" alt="A small outrigger under sail on calm open water" loading="lazy">
-      <figcaption>Open water</figcaption>
-    </figure>
-    <div class="intro rv" style="margin-top:clamp(2rem,1.2rem + 2.4vw,3.4rem)">
-      <h2>Four books. One long road.</h2>
-      <p>One arc, moving in scale from the intimate to the planetary. One relationship. Then one life’s formation. Then a civilization at its limits. Then the whole world stage. Every book stands on its own.</p>
-    </div>
-    <ul class="ledger rv">
-      <li>
-        <a class="row" href="/series/stone-breath/">
-          <span class="row__n">Book I<small>The personal</small></span>
-          <span>
-            <span class="row__t">Stone Breath</span>
-            <span class="row__d">A Navajo-Lithuanian man carries his grandfather’s songs back to the old country and meets a woman who is already whole.</span>
-          </span>
-          <span class="pill pill--now">Out now</span>
-        </a>
-      </li>
-      <li>
-        <a class="row" href="/series/">
-          <span class="row__n">Book II<small>Coming</small></span>
-          <span>
-            <span class="row__t">The Unlost Code</span>
-            <span class="row__d">Finding Your Way Back.</span>
-          </span>
-          <span class="pill">Coming</span>
-        </a>
-      </li>
-      <li>
-        <a class="row" href="/series/the-council-fire/">
-          <span class="row__n">Book III<small>The civilizational</small></span>
-          <span>
-            <span class="row__t">The Council Fire</span>
-            <span class="row__d">Twelve keepers preserve what works through a global unraveling, and set a pact for those who come after.</span>
-          </span>
-          <span class="pill pill--now">Out now</span>
-        </a>
-      </li>
-      <li>
-        <a class="row" href="/series/the-far-messengers/">
-          <span class="row__n">Book IV<small>The planetary</small></span>
-          <span>
-            <span class="row__t">The Far Messengers</span>
-            <span class="row__d">Seven days, one stage, and the oldest human knowledge spoken to a body built to think in centuries.</span>
-          </span>
-          <span class="pill pill--now">Out now</span>
-        </a>
-      </li>
-    </ul>
-    <div class="actions">
-      <a class="arrow arrow--lg" href="/series/">See the whole series <span aria-hidden="true">→</span></a>
-    </div>
-  </div>
-</section>
-
-<!-- ================= THE READER ================= -->
-<section class="sec" id="the-reader">
-  <div class="wrap">
-    <div class="slug"><span>The Executive Reader &middot; out now</span><span>07</span></div>
-    <div class="side rv">
-      <div class="stage__art">
-        <a class="cover-link" href="/reader/">
-          <img class="cover" src="/assets/img/living-as-a-far-messenger-cover.jpg" width="1000" height="1491" alt="Cover of Living as a Far Messenger, the Ancestral Watch Executive Reader" loading="lazy">
-        </a>
-      </div>
-      <div>
-        <h2>Living as a Far Messenger</h2>
-        <p class="lead">The novels are the story. This one is the hand &mdash; the discipline distilled to what a person can begin tonight.</p>
-        <p class="muted">Seventy illustrated pages, two books bound as one. <strong>The Telling</strong> is the teaching, readable in a sitting: the messenger at the dry well, the navigator who carried no map because he <em>was</em> the map, the Stone Breath in full, the seven disciplines. <strong>The Crossing</strong> is where you write &mdash; eleven worksheets meant to be dated and returned to at solstices and birthdays. It opens by asking you to name the far messenger in your own family line, and most people find one within three generations.</p>
-        <p class="punch" style="margin-top:1.4rem"><em>Read it in a sitting. Write in it for a year.</em></p>
-        <div class="actions">
-          <a class="btn" href="https://payhip.com/b/7slqZ">Read it &mdash; $35 <span aria-hidden="true">&rarr;</span></a>
-          <a class="arrow" href="/reader/">About the reader <span aria-hidden="true">&rarr;</span></a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= THE FREE TOOL ================= -->
-<section class="sec sec--panel" id="tool">
-  <div class="wrap">
-    <div class="slug"><span>Free · no registration</span><span>08</span></div>
-    <div class="side side--even">
-      <div class="rv">
-        <h2>The Stone Breath</h2>
-        <p class="lead">An ancient running technique that resets the nervous system in three minutes.</p>
-        <p class="muted">The messengers did not have sports science. They had a way of breathing that let a body cross a hundred miles and still be good for something at the other end. It costs nothing, it works standing still, and the laboratory has since named the mechanism.</p>
-        <div class="count">
-          <div><b>4</b><span>In</span></div>
-          <div><b>4</b><span>Hold</span></div>
-          <div><b>6</b><span>Out</span></div>
-          <div><b>4</b><span>Hold</span></div>
-        </div>
-        <div class="actions">
-          <a class="btn" href="/tools/">Learn the practice <span aria-hidden="true">→</span></a>
-        </div>
-      </div>
-      <figure class="ph ph--4x3 rv">
-        <img src="/assets/world/oak-creek-stones-900.jpg" srcset="/assets/world/oak-creek-stones-900.jpg 900w, /assets/world/oak-creek-stones-1600.jpg 1600w" sizes="(min-width:860px) 50vw, 100vw" width="1600" height="1200" alt="Smooth stones under clear creek water in Oak Creek Canyon" loading="lazy">
-        <figcaption>Oak Creek, the stones under the water</figcaption>
-      </figure>
-    </div>
-  </div>
-</section>
-
-<!-- ================= THREE TRADITIONS ================= -->
-<section class="sec">
-  <div class="wrap">
-    <div class="slug"><span>The braid</span><span>09</span></div>
-    <div class="intro rv">
-      <h2>Three traditions run through every book.</h2>
-      <p>Two came to the author by blood and one by choice. Kept separate, kept whole, and put to work together. You are never asked to mimic a tradition that isn’t yours — you take the timeless principle and adapt it to your own line.</p>
-    </div>
-    <div class="trad rv">
-      <article class="trad__c">
-        <figure class="ph ph--4x3 trad__ph"><img src="/assets/world/sheep-and-the-dog-600.jpg" srcset="/assets/world/sheep-and-the-dog-600.jpg 600w, /assets/world/sheep-and-the-dog-1000.jpg 1000w" sizes="(min-width:860px) 30vw, 100vw" width="1000" height="750" alt="Sheep grazing in sagebrush on the high desert, a herding dog watching, a mountain beyond" loading="lazy"></figure>
-        <svg class="sym" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><line x1="12" y1="170" x2="188" y2="170"/><path d="M 26,170 L 26,124 L 52,106 L 148,106 L 174,124 L 174,170"/><line x1="52" y1="106" x2="52" y2="170" opacity="0.4"/><line x1="148" y1="106" x2="148" y2="170" opacity="0.4"/><line x1="26" y1="140" x2="174" y2="140" opacity="0.35"/><line x1="26" y1="155" x2="174" y2="155" opacity="0.35"/><path d="M 26,124 L 78,80 L 122,80 L 174,124"/><path d="M 52,106 L 88,80" opacity="0.45"/><path d="M 148,106 L 112,80" opacity="0.45"/><path d="M 82,80 L 82,72 L 118,72 L 118,80"/><line x1="82" y1="72" x2="118" y2="72"/><path d="M 92,66 C 84,54 98,48 90,34" opacity="0.55"/><path d="M 108,66 C 102,56 114,50 109,38" opacity="0.35"/><path d="M 106,170 L 106,132 L 136,132 L 136,170"/><line x1="106" y1="140" x2="136" y2="140" opacity="0.45"/><line x1="112" y1="153" x2="112" y2="159" opacity="0.6"/><circle cx="168" cy="44" r="7" opacity="0.9"/><line x1="178.5" y1="44" x2="183.5" y2="44" opacity="0.7"/><line x1="175.4" y1="36.6" x2="179" y2="33" opacity="0.7"/><line x1="168" y1="33.5" x2="168" y2="28.5" opacity="0.7"/><line x1="160.6" y1="36.6" x2="157" y2="33" opacity="0.7"/><line x1="157.5" y1="44" x2="152.5" y2="44" opacity="0.7"/><line x1="160.6" y1="51.4" x2="157" y2="55" opacity="0.7"/><line x1="168" y1="54.5" x2="168" y2="59.5" opacity="0.7"/><line x1="175.4" y1="51.4" x2="179" y2="55" opacity="0.7"/></svg>
-        <span class="trad__n">By blood</span>
-        <h3>Diné</h3>
-        <p>Dawn practice, corn pollen, the four sacred mountains, and a way of counting wealth that has never once been in dollars. Raised in it, in a hogan on Big Mountain.</p>
-      </article>
-      <article class="trad__c">
-        <figure class="ph ph--4x3 trad__ph"><img src="/assets/world/great-tree-kaunas-600.jpg" srcset="/assets/world/great-tree-kaunas-600.jpg 600w, /assets/world/great-tree-kaunas-1000.jpg 1000w" sizes="(min-width:860px) 30vw, 100vw" width="1000" height="750" alt="The spreading green crown of a great old tree in Kaunas, Lithuania" loading="lazy"></figure>
-        <svg class="sym" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><line x1="96" y1="172" x2="96" y2="58"/><line x1="104" y1="172" x2="104" y2="58"/><line x1="26" y1="172" x2="174" y2="172" opacity="0.5"/><path d="M 97,172 L 70,183 L 54,180"/><path d="M 103,172 L 130,183 L 146,180"/><path d="M 98,173 L 82,188 L 70,190" opacity="0.8"/><path d="M 102,173 L 118,188 L 130,190" opacity="0.8"/><path d="M 100,174 L 100,192" opacity="0.7"/><path d="M 97,148 L 62,130 L 56,114"/><path d="M 103,148 L 138,130 L 144,114"/><circle cx="56" cy="108" r="5"/><circle cx="144" cy="108" r="5"/><path d="M 79,139 L 74,150" opacity="0.75"/><path d="M 121,139 L 126,150" opacity="0.75"/><path d="M 97,120 L 68,104 L 64,88"/><path d="M 103,120 L 132,104 L 136,88"/><circle cx="64" cy="82" r="4.4"/><circle cx="136" cy="82" r="4.4"/><path d="M 82,112 L 78,123" opacity="0.75"/><path d="M 118,112 L 122,123" opacity="0.75"/><path d="M 97,94 L 74,80 L 72,64"/><path d="M 103,94 L 126,80 L 128,64"/><circle cx="72" cy="58" r="3.8"/><circle cx="128" cy="58" r="3.8"/><path d="M 96,58 L 86,40 L 100,28 L 114,40 L 104,58"/><path d="M 93,46 L 107,46" opacity="0.7"/><line x1="100" y1="28" x2="100" y2="20"/><circle cx="100" cy="14" r="6.5"/><line x1="100" y1="4" x2="100" y2="7.5"/><line x1="90" y1="14" x2="93.5" y2="14"/><line x1="110" y1="14" x2="106.5" y2="14"/><line x1="93" y1="7" x2="95.4" y2="9.4"/><line x1="107" y1="7" x2="104.6" y2="9.4"/><line x1="93" y1="21" x2="95.4" y2="18.6"/><line x1="107" y1="21" x2="104.6" y2="18.6"/></svg>
-        <span class="trad__n">By blood</span>
-        <h3>Lithuanian</h3>
-        <p>The forest, the song, and the stubbornness of a people who were supposed to disappear four times and did not. Endurance as an inherited technology.</p>
-      </article>
-      <article class="trad__c">
-        <figure class="ph ph--4x3 trad__ph"><img src="/assets/world/aikido-dojo-600.jpg" srcset="/assets/world/aikido-dojo-600.jpg 600w, /assets/world/aikido-dojo-1000.jpg 1000w" sizes="(min-width:860px) 30vw, 100vw" width="1000" height="750" alt="An aikido class in a dojo, a throw in mid-air beneath a calligraphy scroll" loading="lazy"></figure>
-        <svg class="sym" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><line x1="18" y1="172" x2="182" y2="172" opacity="0.55"/><line x1="47" y1="66" x2="39" y2="172"/><line x1="61" y1="66" x2="57" y2="172"/><line x1="153" y1="66" x2="161" y2="172"/><line x1="139" y1="66" x2="143" y2="172"/><line x1="39" y1="172" x2="57" y2="172"/><line x1="143" y1="172" x2="161" y2="172"/><path d="M 33,98 L 167,98 L 167,110 L 33,110 Z"/><path d="M 94,80 L 106,80 L 106,98 L 94,98 Z"/><path d="M 12,60 C 48,34 152,34 188,60 L 179,74 C 147,52 53,52 21,74 Z"/></svg>
-        <span class="trad__n">By choice</span>
-        <h3>Japanese</h3>
-        <p>Read by kerosene lamp as a boy and apprenticed to ever since. Restraint, repair, and the discipline of doing one thing completely before starting the next.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ================= THE AUTHOR ================= -->
-<section class="sec sec--panel" id="author">
-  <div class="wrap">
-    <div class="slug"><span>The author</span><span>10</span></div>
-    <figure class="ph ph--16x9 rv author__circle">
-      <img src="/assets/world/tony-in-the-circle-1440-900.jpg" srcset="/assets/world/tony-in-the-circle-1440-900.jpg 900w, /assets/world/tony-in-the-circle-1440-1600.jpg 1600w" sizes="(min-width:1440px) 1380px, 100vw" width="1600" height="900" alt="Tony Skrelūnas in his cowboy hat, laughing in a circle of chairs around a fire pit at 1440 Multiversity" loading="lazy">
-      <figcaption>In the circle at 1440 Multiversity</figcaption>
-    </figure>
-    <div class="side">
-      <figure class="ph rv" style="aspect-ratio:640/787">
-        <img src="/assets/img/tony-author.jpg" width="640" height="787" alt="Tony Skrelūnas with his grandfather, seated outside on a bench" loading="lazy">
-      </figure>
-      <div class="rv">
-        <h2 class="author__name">Tony Skrelūnas</h2>
-        <p class="author__role">Lithuanian &amp; Diné</p>
-        <p class="author__hook">Raised by his great-grandmother in a hogan on Big Mountain — no electricity, four hundred sheep, a ceremony every dawn. He learned to read by kerosene lamp.</p>
-        <p class="muted">College handed him an identity crisis and an inferiority crisis at the same time — a world that quietly asked him to be someone generic, and told him he was less for not being it. For a while he tried. Then came the realization that turned it: <strong>he could be who he was.</strong> He came back and finished at the top of his class — and his power came back with him.</p>
-        <p class="muted">That is the argument underneath every book in this series. The tools were never lost. They were only set down.</p>
-        <ul class="creds">
-          <li><span>PhD candidate, Sustainable Development Education, Prescott College</span></li>
-          <li><span>Dissertation on human &amp; organizational performance through three lenses: Diné, Lithuanian, Japanese</span></li>
-          <li><span>Faculty at 1440 Multiversity</span></li>
-          <li><span>First person of Lithuanian and Diné descent in NAU’s College of Business Hall of Fame</span></li>
-        </ul>
-        <div class="actions">
-          <a class="arrow arrow--lg" href="/author/">Read his story <span aria-hidden="true">→</span></a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= STORIES ================= -->
-<section class="sec">
-  <div class="wrap">
-    <div class="slug"><span>Stories</span><span>11</span></div>
-    <div class="intro rv">
-      <h2>The thinking behind the series.</h2>
-      <p>Short essays, passages from the books, and the framework that ties it together. Free to read. Each one points you toward a practice or a book.</p>
-    </div>
-    <div class="stories">
-      <div>
-        <ul class="jl rv">
-          <li><a href="/stories/the-calm-you-already-stored/">
-            <p class="jl__k">Essay</p>
-            <h3>You do not make the calm out there</h3>
-            <p>At the dry well, at the sixtieth kilometer, at the phone call in the night — there is no calm to make. You can only spend what you already stored.</p>
-            <span class="jl__go">Read →</span>
-          </a></li>
-          <li><a href="/stories/never-only-men/">
-            <p class="jl__k">Idea &amp; framework</p>
-            <h3>The far messengers were never only men</h3>
-            <p>Past the point where strength surrenders to durability, the deep carries belonged to women — the memory-keepers, song-navigators, and breath-divers history forgot.</p>
-            <span class="jl__go">Read →</span>
-          </a></li>
-          <li><a href="/stories/carry-without-stealing/">
-            <p class="jl__k">The method</p>
-            <h3>How to carry a tradition without stealing it</h3>
-            <p>The wellness world sells the tools with their world deleted. The alternative isn’t purity or plunder — it’s a method.</p>
-            <span class="jl__go">Read →</span>
-          </a></li>
-        </ul>
-        <div class="actions">
-          <a class="arrow arrow--lg" href="/stories/">All the stories <span aria-hidden="true">→</span></a>
-        </div>
-      </div>
-      <figure class="ph ph--3x4 rv">
-        <img src="/assets/world/vilnius-old-town-street-900.jpg" srcset="/assets/world/vilnius-old-town-street-900.jpg 900w, /assets/world/vilnius-old-town-street-1200.jpg 1200w" sizes="(min-width:860px) 33vw, 100vw" width="1200" height="1600" alt="A curving cobbled street of old houses in Vilnius" loading="lazy">
-        <figcaption>Vilnius, the old town</figcaption>
-      </figure>
-    </div>
-  </div>
-</section>
-
-<!-- ================= FREE CHAPTERS (11/20/2026: all five, each to read or to hear) ================= -->
-<section class="sec sec--panel" id="free">
-  <div class="wrap">
-    <div class="slug"><span>Free</span><span>12</span></div>
-    <figure class="ph ph--wide rv">
-      <img src="/assets/world/sedona-sun-clears-the-rim-900.jpg" srcset="/assets/world/sedona-sun-clears-the-rim-900.jpg 900w, /assets/world/sedona-sun-clears-the-rim-1600.jpg 1600w" sizes="(min-width:1440px) 1380px, 100vw" width="1600" height="1067" alt="Red rock walls in Sedona as the sun clears the rim" loading="lazy">
-      <figcaption>Sedona, as the sun clears the rim</figcaption>
-    </figure>
-    <div class="intro rv" style="margin-top:clamp(2rem,1.2rem + 2.4vw,3.4rem)">
-      <h2>Five chapters, free.</h2>
-      <p>Whole chapters from three of the books, set the way they are printed. Read them, or press play and listen: a masculine or a feminine voice, the words lighting up as they are read.</p>
-    </div>
-    <ul class="ledger rv">
-      <li>
-        <a class="row" href="/read/stone-breath/">
-          <span class="row__n">Book I<small>Stone Breath</small></span>
-          <span>
-            <span class="row__t">Chapter One</span>
-            <span class="row__d">A Diné and Lithuanian man carries his grandfather’s songs to the old country, and meets a woman who is already whole.</span>
-          </span>
-          <span class="pill pill--now">▶ Listen · 20 min</span>
-        </a>
-      </li>
-      <li>
-        <a class="row" href="/read/stone-breath/chapter-two/">
-          <span class="row__n">Book I<small>Stone Breath</small></span>
-          <span>
-            <span class="row__t">Chapter Two · The Box He Carried</span>
-            <span class="row__d">The whole chapter, the way it is printed.</span>
-          </span>
-          <span class="pill pill--now">▶ Listen · 22 min</span>
-        </a>
-      </li>
-      <li>
-        <a class="row" href="/read/the-council-fire/">
-          <span class="row__n">Book III<small>The Council Fire</small></span>
-          <span>
-            <span class="row__t">The opening</span>
-            <span class="row__d">The first voice, and Prologue I, The Runners.</span>
-          </span>
-          <span class="pill pill--now">▶ Listen · 19 min</span>
-        </a>
-      </li>
-      <li>
-        <a class="row" href="/read/the-council-fire/the-cascade/">
-          <span class="row__n">Book III<small>The Council Fire</small></span>
-          <span>
-            <span class="row__t">The Cascade</span>
-            <span class="row__d">The twelve keepers in their own voices, telling the crossing itself.</span>
-          </span>
-          <span class="pill pill--now">▶ Listen · 24 min</span>
-        </a>
-      </li>
-      <li>
-        <a class="row" href="/read/the-far-messengers/">
-          <span class="row__n">Book IV<small>The Far Messengers</small></span>
-          <span>
-            <span class="row__t">Before</span>
-            <span class="row__d">How does a people cross a breaking world and arrive still a people?</span>
-          </span>
-          <span class="pill pill--now">▶ Listen · 26 min</span>
-        </a>
-      </li>
-    </ul>
-  </div>
-</section>
-
-<!-- ================= WRITE TO ME ================= -->
-<section class="sec" id="contact">
-  <div class="wrap">
-    <div class="slug"><span>Stay in touch</span><span>13</span></div>
-    <div class="side side--rev">
-      <figure class="ph ph--4x3 rv">
-        <img src="/assets/look/string-lights-dusk-900.jpg" srcset="/assets/look/string-lights-dusk-900.jpg 900w, /assets/look/string-lights-dusk-1600.jpg 1600w" sizes="(min-width:860px) 42vw, 100vw" width="1600" height="900" alt="A glass table and chairs on the lawn, flowers in pots, flags strung between the trees" loading="lazy">
-        <figcaption>The table on the lawn, midsummer</figcaption>
-      </figure>
-      <div class="rv">
-        <h2>Write to me.</h2>
-        <p class="lead">Readers, booksellers, translators, and anyone who wants to pick the tools back up. The address goes straight to me.</p>
-        <a class="mailto" href="mailto:wisdom@ancestralwatch.com">wisdom@ancestralwatch.com</a>
-        <p class="mailto__note">I read everything. I answer what I can.</p>
-        <div class="actions">
-          <a class="arrow" href="https://tribeawaken.com">Coaching, retreats &amp; consulting at TribeAwaken <span aria-hidden="true">→</span></a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
+  <section class="shelves" id="shelves" aria-label="Where to find the books">
+    <p class="k">On the shelves</p>
+    <p class="shelf-list">Barnes &amp; Noble <i>·</i> Apple Books <i>·</i> Kobo <i>·</i> Bookshop.org <i>·</i> Everand <i>·</i> Tolino <i>·</i> Fable <i>·</i> Smashwords <i>·</i> Vivlio <i>·</i> Gardners <i>·</i> BorrowBox</p>
+    <p class="shelf-note">The Council Fire is published at all eleven, and is on its way to libraries through OverDrive, cloudLibrary and Hoopla. Stone Breath and The Far Messengers are at Barnes &amp; Noble, Apple Books, Kobo and more. Paperbacks of Stone Breath and The Council Fire are coming, and so is Book Two, <i style="font-style:italic;color:inherit;padding:0">The Unlost Code: Finding Your Way Back</i>.</p>
+  </section>
 </main>
 
-<!-- ===== THE PRACTICE BEHIND THE BOOKS: Ancestral Peaks ===== -->
-<section class="peaks-tie" aria-label="Ancestral Peaks">
-  <div class="peaks-tie__in">
-    <img src="/assets/peaks-hand-pebble-512.png" alt="A hand holding a river pebble" width="512" height="512" loading="lazy">
-    <div>
-      <p class="peaks-tie__k">The practice behind the books</p>
-      <h3>Ancestral Peaks</h3>
-      <p>The tools in these books are practiced at Ancestral Peaks: guided sessions in a calm voice, the Eight Weeks, the Reading Room with the science of the far messengers, and a live Council each month. The first session is free.</p>
-      <a class="peaks-tie__go" href="https://ancestralpeaks.com">Visit Ancestral Peaks →</a>
+<section class="take" id="take">
+  <div class="wrap">
+    <p class="k">What you take from these books</p>
+    <h2>Tools you can begin tonight.</h2>
+    <div class="take-grid take3">
+      <div><img src="/next/art/fm/stone-gold-seam.jpg" alt=""><p class="k" style="color:var(--ink)">Stone Breath</p><ol>
+        <li><b>The Stone Breath.</b> Stone in hand: in four, hold four, out six, hold four, five times. One minute before any hard conversation or race.</li>
+        <li><b>Four questions to lead any group:</b> what do we love, what is hurting, what do we have, and what can we finish in six months?</li>
+        <li><b>The Headlamp Circle.</b> Name five people who would show up at mile ninety-five of your hardest day, and be someone else’s.</li></ol>
+        <div class="breath"><span>4<small>In</small></span><span>4<small>Hold</small></span><span>6<small>Out</small></span><span>4<small>Hold</small></span></div></div>
+      <div><img src="/next/art/fm/fire-stones.jpg" alt=""><p class="k" style="color:var(--ink)">The Council Fire</p><ol>
+        <li><b>The four-column count.</b> Count your family, team or town as financial, relational, cultural and natural, and name which one has been paying for the other three.</li>
+        <li><b>The council’s one question.</b> Will this plan, deal or purchase repeat the cycles of collapse, or does it honor the great-grandchildren?</li>
+        <li><b>Bring the heart down first.</b> The opening step of the book’s hundred-year healing path.</li></ol></div>
+      <div><img src="/next/art/fm/braided-rope.jpg" alt=""><p class="k" style="color:var(--ink)">The Far Messengers</p><ol>
+        <li><b>The stone in the hand and the counted breath,</b> taught plainly enough to begin tonight.</li>
+        <li><b>The Seven Disciplines</b> of the far messenger, written out at the back of the book.</li>
+        <li><b>Seven pieces cut to the size of a voice,</b> for reading aloud to a family, a team or a room.</li></ol></div>
     </div>
   </div>
 </section>
 
-<!-- ================= FOOTER ================= -->
-<footer class="ftr">
+<div class="wrap">
+  <div class="lower">
+    <section class="free" id="free">
+      <p class="k">Free · read or listen</p>
+      <h2>Five chapters, free.</h2>
+      <ul>
+        <li><a href="/read/stone-breath/"><em>Stone Breath</em><b>Chapter One</b><span>A Diné and Lithuanian man carries his grandfather’s songs to the old country. Listen · 20 min</span></a></li>
+        <li><a href="/read/stone-breath/chapter-two/"><em>Stone Breath</em><b>Chapter Two · The Box He Carried</b><span>The whole chapter, the way it is printed. Listen · 22 min</span></a></li>
+        <li><a href="/read/the-council-fire/"><em>The Council Fire</em><b>The opening</b><span>The first voice, and Prologue I, The Runners. Listen · 19 min</span></a></li>
+        <li><a href="/read/the-council-fire/the-cascade/"><em>The Council Fire</em><b>The Cascade</b><span>The twelve keepers in their own voices. Listen · 24 min</span></a></li>
+        <li><a href="/read/the-far-messengers/"><em>The Far Messengers</em><b>Before</b><span>How does a people cross a breaking world and arrive still a people? Listen · 26 min</span></a></li>
+      </ul>
+    </section>
+    <section class="author" id="author">
+      <p class="k">The author</p>
+      <h2>Tony Skrelūnas</h2>
+      <img src="/assets/img/tony-author.jpg" alt="Tony Skrelūnas with his grandfather on a bench" width="640" height="787">
+      <p class="cap">With his grandfather.</p>
+      <p>Lithuanian and Diné by blood, Japanese by long study. He was raised by his great-grandmother Masan in a hogan on Big Mountain, listening to ancient stories by lamplight. A three-time executive and the founder of nationally recognized programs and companies, he led the governance restructuring of a still-deeply-cultural nation. He writes to help you remember who you are.</p>
+      <ul>
+        <li>MBA; PhD candidate in human performance and resilience, Prescott College</li>
+        <li>The only Native American Lithuanian in NAU’s College of Business Hall of Fame</li>
+        <li>Centennial Alumni Award, Northern Arizona University</li>
+        <li>Faculty, 1440 Multiversity; Prescott College’s 2025 PhD commencement speaker</li>
+      </ul>
+      <div class="btns"><a class="btn" href="/author/">Read his story</a></div>
+    </section>
+    <section class="reader" id="reader">
+      <p class="k">The Executive Reader · out now</p>
+      <h2>Living as a Far Messenger</h2>
+      <img src="/assets/img/living-as-a-far-messenger-cover.jpg" alt="Living as a Far Messenger cover" width="1000" height="1491">
+      <p>The novels are the story. This one is the hand: the discipline distilled to what a person can begin tonight. Seventy illustrated pages, two books bound as one: The Telling, readable in a sitting, and The Crossing, eleven worksheets meant to be dated and returned to at solstices and birthdays.</p>
+      <p class="pull" style="font-size:1.25rem">Read it in a sitting. Write in it for a year.</p>
+      <div class="btns"><a class="btn solid" href="https://payhip.com/b/7slqZ">Read it · $35</a></div>
+    </section>
+  </div>
+
+  <section class="photos" aria-label="Photographs from the world of the books">
+    <p class="k">Photographs · The world of the books</p>
+    <div class="photo-grid">
+      <figure><img src="/assets/world/navigator-at-the-bow-at-dawn-600.jpg" alt="An outrigger canoe at sunset" loading="lazy"><figcaption class="cap">Open water. The author’s own race photos.</figcaption></figure>
+      <figure><img src="/assets/world/mountaineer-on-a-snow-slope-600.jpg" alt="Two roped climbers on a snowy ridge" loading="lazy"><figcaption class="cap">The high passes.</figcaption></figure>
+      <figure><img src="/assets/world/lithuania-forest-road-900.jpg" alt="A sandy road through pine forest in Lithuania" loading="lazy"><figcaption class="cap">Lithuania, pine and birch.</figcaption></figure>
+      <figure><img src="/assets/world/salt-caravan-at-dusk-600.jpg" alt="A camel caravan crossing the dunes" loading="lazy"><figcaption class="cap">The dunes of Erg Chigaga.</figcaption></figure>
+      <figure><img src="/assets/world/trail-runner-in-fog-600.jpg" alt="A runner on a forest trail" loading="lazy"><figcaption class="cap">The trail. The author’s own race photos.</figcaption></figure>
+      <figure><img src="/assets/world/oak-creek-canyon-autumn-600.jpg" alt="Oak Creek Canyon in autumn" loading="lazy"><figcaption class="cap">Sedona and Oak Creek, where Stone Breath begins.</figcaption></figure>
+    </div>
+    <div class="maps">
+      <figure style="margin:0"><img src="/next/art/fm/map-empty-quarter.jpg" alt="Map: the Empty Quarter" loading="lazy"><figcaption class="cap">The Empty Quarter. Map from The Far Messengers.</figcaption></figure>
+      <figure style="margin:0"><img src="/next/art/fm/map-great-triangle.jpg" alt="Map: the Great Triangle of the Pacific" loading="lazy"><figcaption class="cap">The Great Triangle. Map from The Far Messengers.</figcaption></figure>
+    </div>
+  </section>
+  <section class="notices" aria-label="Notices">
+    <p class="k">Notices</p><h2>Classifieds</h2>
+    <div class="notices-grid">
+      <p class="notice"><b>Free.</b> Five chapters from three of the books, to read or to hear in a masculine or a feminine voice. <a href="#free">Read them here.</a></p>
+      <p class="notice"><b>The Stone Breath.</b> In four, hold four, out six, hold four. Three rounds, one minute. Costs nothing, works standing still. <a href="/tools/">Learn it.</a></p>
+      <p class="notice"><b>Reading circles.</b> The Council Fire is marked into twenty-six evenings for reading aloud, with three questions for after each one. <a href="/the-record/#evenings">See the Evenings.</a></p>
+      <p class="notice"><b>For leaders.</b> Living as a Far Messenger, the Executive Reader: seventy illustrated pages, eleven worksheets. Read it in a sitting. Write in it for a year. <a href="https://payhip.com/b/7slqZ">$35.</a></p>
+      <p class="notice"><b>Coming.</b> Book Two of The Ancestral Watch, <i>The Unlost Code: Finding Your Way Back</i>.</p>
+      <p class="notice"><b>In stores.</b> Barnes &amp; Noble, Apple Books, Kobo, Bookshop.org, Everand and more. <a href="#shelves">Where to find them.</a></p>
+      <p class="notice"><b>Write to the author.</b> Readers, booksellers, translators. The address goes straight to him. <a href="mailto:wisdom@ancestralwatch.com">wisdom@ancestralwatch.com</a></p>
+    </div>
+  </section>
+</div>
+
+<footer>
   <div class="wrap">
-    <div class="ftr__grid">
-      <div>
-        <p class="ftr__brand">The Ancestral Watch</p>
-        <p class="ftr__tag">Instructions, carried.</p>
-        <div class="ftr__langs">
-          <a href="/">English</a><span>·</span>
-          <a href="/ja/">日本語</a><span>·</span>
-          <a href="/lt/">Lietuvių</a>
-        </div>
-      </div>
-      <div>
-        <h4>The Books</h4>
-        <ul>
-          <li><a href="/series/stone-breath/">Stone Breath</a></li>
-          <li><a href="/series/the-council-fire/">The Council Fire</a></li>
-          <li><a href="/series/the-far-messengers/">The Far Messengers</a></li>
-          <li><a href="/series/">All four books</a></li>
-          <li><a href="https://ancestralpeaks.com">Ancestral Peaks, the practice</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Free</h4>
-        <ul>
-          <li><a href="/#free">Five free chapters, to read or hear</a></li>
-          <li><a href="/tools/">The Stone Breath tool</a></li>
-          <li><a href="/tools/#dawn-vow">The Dawn Vow</a></li>
-          <li><a href="/tools/#envy-protocol">The Envy Protocol</a></li>
-          <li><a href="/stories/">Stories &amp; essays</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Elsewhere</h4>
-        <ul>
-          <li><a href="/author/">Tony Skrelūnas</a></li>
-          <li><a href="https://tribeawaken.com">TribeAwaken — retreats &amp; coaching</a></li>
-          <li><a href="mailto:wisdom@ancestralwatch.com">wisdom@ancestralwatch.com</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="ftr__legal">
-      <span>© 2026 Tony Skrelūnas · The Ancestral Watch</span>
-      <span>The tools were never lost. Only set down.</span>
-    </div>
+    <div><h3>The Ancestral Watch</h3><p>Instructions, carried. The tools were never lost, only set down.</p><p><a href="mailto:wisdom@ancestralwatch.com">wisdom@ancestralwatch.com</a></p></div>
+    <div><p class="k">The books</p><ul><li><a href="/series/stone-breath/">Stone Breath</a></li><li><a href="/series/the-council-fire/">The Council Fire</a></li><li><a href="/series/the-far-messengers/">The Far Messengers</a></li><li><a href="/reader/">Living as a Far Messenger</a></li></ul></div>
+    <div><p class="k">Free</p><ul><li><a href="#free">Five free chapters</a></li><li><a href="/tools/">The Stone Breath tool</a></li><li><a href="/stories/">Stories &amp; essays</a></li><li><a href="/lamplight/">Reading Room</a></li></ul></div>
+    <div><p class="k">Elsewhere</p><ul><li><a href="https://ancestralpeaks.com">Ancestral Peaks, the practice</a></li><li><a href="https://tribeawaken.com">TribeAwaken</a></li><li><a href="/ja/">日本語</a> · <a href="/lt/">Lietuvių</a></li></ul></div>
   </div>
 </footer>
-
 <script>
-/* ---------- reveal ---------- */
 (function(){
-  var els=document.querySelectorAll('.rv');
-  if(!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion:reduce)').matches){
-    els.forEach(function(e){e.classList.add('in')});return;
-  }
-  var io=new IntersectionObserver(function(es){
-    es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})
-  },{rootMargin:'0px 0px -6% 0px',threshold:.05});
-  els.forEach(function(e){io.observe(e)});
-  function sweep(){
-    els.forEach(function(e){
-      if(e.classList.contains('in'))return;
-      var r=e.getBoundingClientRect();
-      if(r.top<(window.innerHeight||0)*1.02){e.classList.add('in');io.unobserve(e)}
-    });
-  }
-  window.addEventListener('load',function(){sweep();setTimeout(sweep,260)});
-  setTimeout(sweep,1200);
+  var L=[{"t": "You took? Then you owe.", "w": "Opa Werner · The Council Fire"}, {"t": "A song is a map you can neither drop nor burn.", "w": "the oldest grandfather · The Council Fire"}, {"t": "Panic kills. Calm carries you across.", "w": "the narrator · The Council Fire"}, {"t": "A camp with old men in it is a people. A camp with no old men in it is a gym.", "w": "Kiprono · The Council Fire"}, {"t": "The beauty is in the rub.", "w": "Ugnė · The Council Fire"}, {"t": "We will go the same way we came. Not running away. Walking toward.", "w": "Illary’s grandmother · The Council Fire"}, {"t": "Then we learn. And we own it.", "w": "Nizhoní · The Council Fire"}, {"t": "Twelve. I have crossed on less.", "w": "Te Rangi · The Council Fire"}, {"t": "Put them in the room together. Every year. Forever.", "w": "Chariya · The Council Fire"}, {"t": "The calm, and then the house.", "w": "Illary and the physician Ingrid Halvorsen · The Council Fire"}, {"t": "You do not eat the herd. You eat what the herd makes.", "w": "Kiprono · The Council Fire"}, {"t": "Four fingers happen to you. The thumb is the one you move.", "w": "Vahan · The Council Fire"}, {"t": "A stone you keep is only a rock. A stone you pass is a covenant.", "w": "Stone Breath · Chapter 20"}, {"t": "I stayed because the things that keep me alive are here. A person can leave. A song stays.", "w": "Austėja · Stone Breath"}, {"t": "You were only rich if other people were carrying the same knowledge.", "w": "Tonas · Stone Breath"}, {"t": "They are not sad. They are the sound of people not stopping.", "w": "Rasa’s grandmother · The Far Messengers"}, {"t": "Survival is bodies reaching the shore. Arrival is the songs walking off the boat.", "w": "Rasa · The Far Messengers"}, {"t": "The crossing isn’t made out there. It’s made before.", "w": "Nalu · The Far Messengers"}];
+  try{
+    var d=new Date();
+    var fmt=d.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric'});
+    var t=document.getElementById('today'); if(t) t.textContent=fmt;
+    var dl=document.getElementById('dl-date'); if(dl) dl.textContent=fmt;
+    var start=new Date(2026,11,1); var day=Math.floor((new Date(d.getFullYear(),d.getMonth(),d.getDate())-start)/86400000);
+    var no=document.getElementById('dl-no'); if(no && day>=0) no.textContent='Vol. I · No. '+(day+1);
+    var i=((day%L.length)+L.length)%L.length;
+    document.getElementById('tl-q').textContent=L[i].t; document.getElementById('tl-w').textContent=L[i].w;
+  }catch(e){}
 })();
-/* ---------- menu ---------- */
-(function(){
-  var b=document.getElementById('burger'),m=document.getElementById('menu'),c=document.getElementById('menuClose');
-  if(!b||!m)return;
-  function open(){m.classList.add('open');b.setAttribute('aria-expanded','true');document.body.classList.add('locked')}
-  function shut(){m.classList.remove('open');b.setAttribute('aria-expanded','false');document.body.classList.remove('locked')}
-  b.addEventListener('click',function(){m.classList.contains('open')?shut():open()});
-  if(c)c.addEventListener('click',shut);
-  m.addEventListener('click',function(e){if(e.target.tagName==='A')shut()});
-  document.addEventListener('keydown',function(e){if(e.key==='Escape')shut()});
-})();
-/* a tap on a book's cover, title or description opens its own page; the buttons keep their own links */
-document.querySelectorAll('.stage[data-book]').forEach(function(b){b.addEventListener('click',function(e){if(e.target.closest('a,button'))return;if(String(window.getSelection())){return;}location.href=b.getAttribute('data-book');});});
 </script>
 <script src="/js/aw-gate.js?v=1" defer></script>
 </body>
