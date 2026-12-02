@@ -90,6 +90,15 @@ h1,h2,h3,h4{font-family:"Fraunces",Georgia,serif;font-weight:800;letter-spacing:
 .shelf-list{margin:10px 0 8px;font:800 clamp(1.15rem,2.2vw,1.7rem)/1.45 "Fraunces",Georgia,serif}
 .shelf-list i{color:var(--red);font-style:normal;padding:0 .25em}
 .shelf-note{margin:0 auto;max-width:44rem;font-size:.95rem;color:var(--ink2)}
+.features{border-top:3px double var(--rule);padding:22px 0 30px}
+.feat-grid{display:grid;grid-template-columns:1fr 1fr;gap:34px;margin-top:14px}
+.feat{text-decoration:none;display:block}
+.feat img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.feat .k{margin-top:12px}
+.feat h3{font-size:clamp(1.6rem,2.6vw,2.3rem);line-height:1.05;margin:6px 0 8px;font-weight:900}
+.feat p{margin:0;font-size:1rem;color:var(--ink2)}
+.feat:hover h3{color:var(--red)}
+@media (max-width:760px){.feat-grid{grid-template-columns:1fr;gap:26px}}
 /* takeaways */
 .take{background:var(--paper2);border-top:3px double var(--rule);border-bottom:3px double var(--rule);margin-top:10px}
 .take .wrap{padding-top:34px;padding-bottom:38px}
@@ -204,6 +213,7 @@ footer ul{list-style:none;margin:8px 0 0;padding:0}
         <li><a href="#stone-breath"><b><span class="num">I</span>Stone Breath</b><span>Book One. Sedona, Lithuania, Kyoto, the Alps.</span></a></li>
         <li><a href="#council-fire"><b><span class="num">II</span>The Council Fire</b><span>Book Three. Twelve keepers, one pact.</span></a></li>
         <li><a href="#far-messengers"><b><span class="num">III</span>The Far Messengers</b><span>Book Four. Seven days in a valley where the ice used to be.</span></a></li>
+        <li><a href="/next/stories/tonas-and-austeja/"><b><span class="num">★</span>Tonas and Austėja</b><span>Feature: the couple at the heart of Stone Breath.</span></a></li>
         <li><a href="#take"><b><span class="num">IV</span>What you take from them</b><span>Nine tools, three books, begin tonight.</span></a></li>
         <li><a href="#free"><b><span class="num">V</span>Five chapters, free</b><span>Read them, or press play.</span></a></li>
         <li><a href="#author"><b><span class="num">VI</span>The author</b><span>Raised on Big Mountain. Three traditions.</span></a></li>
@@ -289,6 +299,13 @@ footer ul{list-style:none;margin:8px 0 0;padding:0}
       </div>
     </article>
   </div>
+  <section class="features" aria-label="Features">
+    <p class="k">Features</p>
+    <div class="feat-grid">
+      <a class="feat" href="/next/stories/tonas-and-austeja/"><img src="/next/art/couple/the-oak.jpg" alt="Tonas and Austėja at a great oak at sunset" loading="lazy"><p class="k">Inside Stone Breath</p><h3>She Stayed. He Carried the Songs Home.</h3><p>A Diné and Lithuanian consultant carries a smuggled book of songs to Lithuania and meets a woman who was already whole when he got there.</p></a>
+      <a class="feat" href="/next/stories/the-council-fire/"><img src="/assets/img/wc/cf-fire-nye-wide-1000.jpg" alt="A fire in a ring of stones at night" loading="lazy"><p class="k">Inside The Council Fire</p><h3>Twelve Keepers, One Fire, and One Question for Everything</h3><p>Twelve keepers from six continents gather at a solstice fire and remember how a people crosses hard ground, and rebuilds.</p></a>
+    </div>
+  </section>
   <section class="shelves" aria-label="Where to find the books">
     <p class="k">On the shelves</p>
     <p class="shelf-list">Barnes &amp; Noble <i>·</i> Apple Books <i>·</i> Kobo <i>·</i> Bookshop.org <i>·</i> Everand <i>·</i> Tolino <i>·</i> Fable <i>·</i> Smashwords <i>·</i> Vivlio <i>·</i> Gardners <i>·</i> BorrowBox</p>
