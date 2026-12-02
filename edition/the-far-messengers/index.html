@@ -431,7 +431,7 @@
   document.querySelectorAll('[data-price]').forEach(function(s){ s.textContent = PRICE; });
   // THE ONE PLACE the buy button gets its address: the store product's link. Empty until the product exists;
   // while it is empty the button stays where it is.
-  var BUY = '';
+  var BUY = 'https://payhip.com/b/IxkW4';
   var buy = document.getElementById('ie-buy');
   if (BUY) { buy.href = BUY; buy.removeAttribute('aria-disabled'); }
   else buy.addEventListener('click', function(e){ e.preventDefault(); });
