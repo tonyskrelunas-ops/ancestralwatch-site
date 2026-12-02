@@ -61,3 +61,10 @@ footer b{font:900 1.6rem "Fraunces",Georgia,serif;color:var(--paper)}
  .twelve-grid{grid-template-columns:repeat(2,1fr);gap:16px}
  .bookbox{grid-template-columns:100px 1fr;gap:14px}
 }
+.phones{margin:34px -120px}
+.phones .k{text-align:center;margin-bottom:10px}
+.phones-row{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.phones figure{margin:0}
+.phones figcaption{text-align:center}
+@media (max-width:1000px){.phones{margin:30px 0}}
+@media (max-width:760px){.phones-row{grid-template-columns:repeat(3,1fr);gap:8px}.phones figcaption{font-size:.66rem}}
