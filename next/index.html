@@ -48,6 +48,11 @@ h1,h2,h3,h4{font-family:"Fraunces",Georgia,serif;font-weight:800;letter-spacing:
 .creds .wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 0;padding-top:14px;padding-bottom:14px}
 .creds span{font:700 .7rem/1.5 "Hanken Grotesk",Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;padding:0 14px;border-left:1px solid rgba(23,19,15,.35)}
 .creds span:first-child{border-left:0}
+.dateline{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:0;padding:9px 0;border-top:1px solid var(--rule);font:700 .74rem/1.4 "Hanken Grotesk",Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.todayline{background:var(--paper);border-bottom:1px solid var(--rule)}
+.todayline .wrap{display:flex;align-items:baseline;justify-content:center;gap:14px;flex-wrap:wrap;padding-top:16px;padding-bottom:16px;text-align:center}
+.todayline q{font:500 italic clamp(1.15rem,2vw,1.5rem)/1.3 "Fraunces",Georgia,serif;quotes:"“" "”"}
+@media (max-width:760px){.dateline{justify-content:center;text-align:center}.dateline span:last-child{display:none}}
 /* front page */
 .front{display:grid;grid-template-columns:250px 1fr 300px;gap:0;margin-top:34px;border-top:3px double var(--rule)}
 .front>*{padding:22px 26px 30px}
@@ -188,6 +193,7 @@ footer ul{list-style:none;margin:8px 0 0;padding:0}
     <h1>The Ancestral Watch</h1>
     <p>Four books by Tony Skrelūnas on the far messengers, the trained carriers every people once raised, and the tools they left for the rest of us.</p>
   </header>
+  <p class="dateline"><span id="dl-date">Wednesday, December 2, 2026</span><span id="dl-no">Vol. I · No. 2</span><span>Today’s edition · Free to read</span></p>
   <nav class="nav">
     <a href="#books">The Books</a><a href="/next/the-council-fire/">The Record</a><a href="#free">Read Free</a><a href="/tools/">The Tools</a><a href="#author">The Author</a><a href="/stories/">Stories</a><a href="/lamplight/">Reading Room</a><a href="https://ancestralpeaks.com">Ancestral Peaks</a>
   </nav>
@@ -203,6 +209,7 @@ footer ul{list-style:none;margin:8px 0 0;padding:0}
     </div>
   </div>
 </section>
+<div class="todayline"><div class="wrap"><span class="k">Today’s line</span><q id="tl-q">The crossing isn’t made out there. It’s made before.</q><span id="tl-w" class="meta">Nalu · The Far Messengers</span></div></div>
 <div class="creds"><div class="wrap"><span>MBA</span><span>PhD candidate in human performance and resilience, Prescott College</span><span>The only Native American Lithuanian in NAU’s College of Business Hall of Fame</span><span>Centennial Alumni Award, Northern Arizona University</span><span>Faculty, 1440 Multiversity</span><span>In Barnes &amp; Noble, Apple Books, Kobo, Bookshop.org and libraries worldwide</span><span>Paperbacks of Stone Breath and The Council Fire coming</span></div></div>
 
 <main class="wrap" id="books">
@@ -403,7 +410,19 @@ footer ul{list-style:none;margin:8px 0 0;padding:0}
   </div>
 </footer>
 <script>
-try{document.getElementById('today').textContent=new Date().toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric'});}catch(e){}
+(function(){
+  var L=[{"t": "You took? Then you owe.", "w": "Opa Werner · The Council Fire"}, {"t": "A song is a map you can neither drop nor burn.", "w": "the oldest grandfather · The Council Fire"}, {"t": "Panic kills. Calm carries you across.", "w": "the narrator · The Council Fire"}, {"t": "A camp with old men in it is a people. A camp with no old men in it is a gym.", "w": "Kiprono · The Council Fire"}, {"t": "The beauty is in the rub.", "w": "Ugnė · The Council Fire"}, {"t": "We will go the same way we came. Not running away. Walking toward.", "w": "Illary’s grandmother · The Council Fire"}, {"t": "Then we learn. And we own it.", "w": "Nizhoní · The Council Fire"}, {"t": "Twelve. I have crossed on less.", "w": "Te Rangi · The Council Fire"}, {"t": "Put them in the room together. Every year. Forever.", "w": "Chariya · The Council Fire"}, {"t": "The calm, and then the house.", "w": "Illary and the physician Ingrid Halvorsen · The Council Fire"}, {"t": "You do not eat the herd. You eat what the herd makes.", "w": "Kiprono · The Council Fire"}, {"t": "Four fingers happen to you. The thumb is the one you move.", "w": "Vahan · The Council Fire"}, {"t": "A stone you keep is only a rock. A stone you pass is a covenant.", "w": "Stone Breath · Chapter 20"}, {"t": "I stayed because the things that keep me alive are here. A person can leave. A song stays.", "w": "Austėja · Stone Breath"}, {"t": "You were only rich if other people were carrying the same knowledge.", "w": "Tonas · Stone Breath"}, {"t": "They are not sad. They are the sound of people not stopping.", "w": "Rasa’s grandmother · The Far Messengers"}, {"t": "Survival is bodies reaching the shore. Arrival is the songs walking off the boat.", "w": "Rasa · The Far Messengers"}, {"t": "The crossing isn’t made out there. It’s made before.", "w": "Nalu · The Far Messengers"}];
+  try{
+    var d=new Date();
+    var fmt=d.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric'});
+    var t=document.getElementById('today'); if(t) t.textContent=fmt;
+    var dl=document.getElementById('dl-date'); if(dl) dl.textContent=fmt;
+    var start=new Date(2026,11,1); var day=Math.floor((new Date(d.getFullYear(),d.getMonth(),d.getDate())-start)/86400000);
+    var no=document.getElementById('dl-no'); if(no && day>=0) no.textContent='Vol. I · No. '+(day+1);
+    var i=((day%L.length)+L.length)%L.length;
+    document.getElementById('tl-q').textContent=L[i].t; document.getElementById('tl-w').textContent=L[i].w;
+  }catch(e){}
+})();
 </script>
 </body>
 </html>
