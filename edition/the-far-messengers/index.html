@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" /><link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <title>The Far Messengers, the Immersive Edition | Ancestral Watch</title>
+  <meta name="description" content="The whole book, read to you by a cast of voices, with the words lighting as they are read. Fifty-two parts. Six hours and twenty-three minutes." />
+  <link rel="canonical" href="https://ancestralwatch.com/edition/the-far-messengers/" />
+  <meta property="og:title" content="The Far Messengers, the Immersive Edition" />
+  <meta property="og:description" content="The whole book, read to you by a cast of voices, with the words lighting as they are read. Fifty-two parts. Six hours and twenty-three minutes." />
+  <meta property="og:image" content="https://ancestralwatch.com/edition/the-far-messengers/cover.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="/css/tokens.css" />
+  <link rel="stylesheet" href="/css/style.css?v=5" />
+  <link rel="stylesheet" href="/assets/daylight.css?v=8">
+  <link rel="stylesheet" href="/assets/aw-editorial.css?v=1">
+<style>
+/* page-local: the Immersive Edition (the rules of edition/stone-breath/, and this book's own below) */
+.ie{--g:#0E0E0E;--gd:#555;--ik:#0E0E0E;--soft:#555;--p2:#fff;--p3:#F4F4F2;--line:rgba(0,0,0,.12);--blue:#1E4E8C}
+.ie section{padding-block:clamp(2.75rem,2rem + 4vw,5rem)}
+.ie .wrap{max-width:62rem}
+.ie-k{font:600 .72rem/1.3 var(--ed-sans);letter-spacing:.18em;text-transform:uppercase;color:var(--gd);margin:0 0 .9rem}
+.ie h2{font-size:clamp(1.9rem,1.4rem + 2.4vw,3.2rem);line-height:1.05;margin:0 0 1rem;max-width:22ch}
+.ie p{max-width:60ch}
+.ie-orn{text-align:center;color:var(--g);letter-spacing:.9em;font-size:.7rem;margin:0;padding-left:.9em}
+/* opening */
+.ie-hero{background:#0B0B0B;color:#fff;position:relative;overflow:hidden}
+.ie-hero .wrap{position:relative;display:grid;gap:2rem;align-items:center}
+.ie-hero .ie-k{color:rgba(255,255,255,.72)}
+.ie-hero h1{font-size:clamp(3rem,2rem + 5.5vw,5.6rem);line-height:.95;margin:0;color:#fff}
+.ie-hero h1 span{display:block;font-family:var(--ed-serif);font-weight:400;letter-spacing:0;font-style:italic;font-size:.46em;line-height:1.2;color:rgba(255,255,255,.72);margin-top:.5rem}
+.ie-hero__lead{font-size:clamp(1.05rem,1rem + .5vw,1.3rem);line-height:1.55;color:rgba(255,255,255,.78);margin:1.2rem 0 1.6rem}
+.ie-hero__cover{justify-self:center;width:min(64vw,300px)}
+.ie-hero__cover img{display:block;width:100%;height:auto;border-radius:3px;box-shadow:0 24px 60px rgba(0,0,0,.55),0 0 0 1px rgba(237,230,213,.12)}
+.ie-hero__btns{display:flex;flex-wrap:wrap;gap:.75rem}
+.ie-hero .btn.btn--primary,.ie-breath .btn.btn--primary{background:#fff !important;color:#0E0E0E !important}
+.ie-hero .btn.btn--primary:hover,.ie-breath .btn.btn--primary:hover{background:#dfe8f5 !important}
+.ie-hero .btn.btn--ghost{color:#fff !important;border-bottom-color:#fff !important;background:transparent !important}
+.ie-hero__btns{align-items:center;gap:1rem 1.6rem !important}
+.ie-tag{display:inline-block;font:600 .68rem/1 var(--ed-sans);letter-spacing:.14em;text-transform:uppercase;border:1px solid rgba(255,255,255,.5);color:rgba(255,255,255,.72);padding:.4rem .6rem;border-radius:99px;margin-bottom:1.1rem}
+/* what's inside */
+.ie-inside{list-style:none;margin:1.5rem 0 0;padding:0;display:grid;gap:0;border-top:1px solid var(--line)}
+.ie-inside li{padding:1.05rem 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:2.2rem 1fr;gap:.25rem .5rem}
+.ie-inside b{font-family:var(--ed-sans);font-weight:700;letter-spacing:-.01em;font-size:1.2rem;color:var(--ik)}
+.ie-inside span{grid-column:2;color:var(--soft);line-height:1.5}
+.ie-inside i{font:600 .75rem/1.9 var(--ed-sans);color:var(--gd);font-style:normal;letter-spacing:.08em}
+/* Austėja */
+.ie-aus{background:var(--p3)}
+.ie-aus .wrap{display:grid;gap:1.75rem;align-items:center}
+.ie-aus img{width:100%;max-width:340px;height:auto;aspect-ratio:700/790;object-fit:cover;object-position:50% 0;border-radius:3px;display:block;box-shadow:0 14px 34px rgba(0,0,0,.22)}
+.ie-aus blockquote{margin:0;font-family:var(--ed-serif);font-style:italic;font-size:clamp(1.35rem,1.1rem + 1.4vw,2.1rem);line-height:1.3;color:var(--ik);max-width:24ch}
+.ie-aus cite{display:block;font:600 .7rem/1.4 var(--ed-sans);letter-spacing:.16em;text-transform:uppercase;color:var(--gd);font-style:normal;margin-top:1rem}
+/* the path */
+.ie-path{list-style:none;margin:2rem 0 0;padding:0 0 0 1.75rem;position:relative}
+.ie-path::before{content:"";position:absolute;left:.42rem;top:.6rem;bottom:.6rem;width:2px;background:linear-gradient(var(--g),rgba(0,0,0,.18))}
+.ie-part{font:600 .7rem/1.3 var(--ed-sans);letter-spacing:.18em;text-transform:uppercase;color:var(--gd);padding:1.6rem 0 .5rem}
+.ie-day{position:relative;padding:.85rem 0;border-bottom:1px solid rgba(0,0,0,.08)}
+.ie-dot{position:absolute;left:-1.75rem;top:1.25rem;width:.95rem;height:.95rem;border-radius:50%;background:var(--p2);border:2px solid var(--g)}
+.ie-day__k{font:600 .72rem/1.4 var(--ed-sans);letter-spacing:.1em;text-transform:uppercase;color:var(--soft);margin:0 0 .2rem;display:flex;flex-wrap:wrap;gap:.3rem .7rem;align-items:center}
+.ie-day__k i{font-style:normal;color:var(--gd);letter-spacing:.08em;opacity:.85}
+.ie-day__k b{background:var(--blue);color:#fff !important;padding:.22rem .55rem;border-radius:99px;letter-spacing:.08em}
+.ie-day h3{letter-spacing:-.01em;font-size:clamp(1.15rem,1.05rem + .5vw,1.4rem);margin:0;line-height:1.25;color:var(--ik)}
+.ie-day__tool{margin:.2rem 0 0;color:var(--soft);font-size:.95rem}
+.ie-day--open{background:var(--p2);border:1px solid var(--line);border-left:3px solid var(--g);border-radius:2px;padding:1.25rem 1.1rem 1.35rem;margin-left:-.2rem;box-shadow:0 10px 28px rgba(0,0,0,.08)}
+.ie-day--open .ie-dot{background:var(--g);left:-1.6rem}
+.ie-day--open h3{font-size:clamp(1.5rem,1.2rem + 1.2vw,2rem)}
+.ie-day__more{margin:.7rem 0 1rem;color:var(--soft);line-height:1.55}
+/* the breath */
+.ie-breath{background:#0B0B0B;color:#fff;text-align:center}
+.ie-breath .ie-k{color:rgba(255,255,255,.72)}
+.ie-breath h2{color:#fff;margin-inline:auto}
+.ie-breath p{margin-inline:auto;color:rgba(255,255,255,.78)}
+.ie-ring{position:relative;width:min(70vw,290px);aspect-ratio:1;margin:2.2rem auto 1.4rem;display:grid;place-items:center}
+.ie-ring__c{position:absolute;inset:0;border-radius:50%;border:2px solid rgba(255,255,255,.72);background:radial-gradient(circle,rgba(255,255,255,.16),rgba(255,255,255,.03) 70%);transform:scale(.56);transition:transform 4s cubic-bezier(.37,0,.63,1)}
+.ie-ring__s{width:27%;aspect-ratio:1.25;border-radius:52% 48% 50% 50%/56% 54% 46% 44%;background:radial-gradient(circle at 36% 30%,#C9BEAD,#8f8372 60%,#6b6052);position:absolute;box-shadow:0 6px 18px rgba(0,0,0,.4)}
+.ie-ring__t{position:absolute;bottom:-.3rem;left:0;right:0;transform:translateY(100%);margin:0;max-width:none;font-family:var(--ed-sans);font-weight:700;font-size:1.5rem;color:#fff}
+.ie-ring__t small{display:block;font:600 .7rem/1.6 var(--ed-sans);letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.72);min-height:1.2em}
+.ie-breath__go{margin-top:4.6rem}
+/* the price */
+.ie-price__card{background:var(--p2);border:1px solid var(--line);border-top:4px solid var(--g);border-radius:2px;padding:clamp(1.5rem,1rem + 3vw,3rem);max-width:40rem;margin-inline:auto;box-shadow:0 18px 44px rgba(0,0,0,.1)}
+.ie-price__n{font-family:var(--ed-sans);font-weight:800;letter-spacing:-.04em;font-size:clamp(3.2rem,2.5rem + 4vw,5rem);line-height:1;color:var(--ik);margin:0}
+.ie-price__n small{display:block;font-family:var(--ed-serif);font-weight:400;letter-spacing:0;font-size:.3em;font-style:italic;color:var(--gd);margin-top:.5rem;line-height:1.3}
+.ie-price ul{list-style:none;margin:1.5rem 0;padding:0}
+.ie-price li{padding:.6rem 0 .6rem 1.6rem;border-bottom:1px solid rgba(0,0,0,.1);position:relative;line-height:1.45;color:var(--ik)}
+.ie-price li::before{content:"\25C6";position:absolute;left:0;top:.85rem;font-size:.6rem;color:var(--g)}
+.ie-price li strong{color:var(--ik);font-weight:800}
+.ie-price .btn{width:100%;text-align:center;justify-content:center}
+.ie-note{font-size:.85rem;color:var(--soft);margin:.8rem 0 0;text-align:center;max-width:none!important}
+.ie-note b{font:600 .66rem/1 var(--ed-sans);letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--g);color:var(--gd);padding:.25rem .45rem;border-radius:99px;margin-right:.4rem}
+@media (min-width:860px){
+  .ie-hero .wrap{grid-template-columns:1.25fr .75fr;gap:4rem}
+  .ie-hero__cover{width:100%;max-width:360px;justify-self:end}
+  .ie-inside{grid-template-columns:1fr 1fr;column-gap:3rem}
+  .ie-aus .wrap{grid-template-columns:340px 1fr;gap:4rem}
+  .ie-path{max-width:44rem}
+}
+@media (prefers-reduced-motion:reduce){.ie-ring__c{transition:none!important}}
+/* The Far Messengers */
+.ie-quote{background:var(--p3)}
+.ie-quote blockquote{margin:0 auto;font-family:var(--ed-serif);font-style:italic;font-size:clamp(1.35rem,1.1rem + 1.4vw,2.1rem);line-height:1.3;color:var(--ik);max-width:30ch}
+.ie-quote cite{display:block;font:600 .7rem/1.4 var(--ed-sans);letter-spacing:.16em;text-transform:uppercase;color:var(--gd);font-style:normal;margin-top:1rem}
+.ie-book p{line-height:1.65}
+.ie-book .ie-about{margin-top:2rem;padding-top:1.2rem;border-top:1px solid rgba(0,0,0,.12);color:var(--soft)}
+[data-price]{display:inline!important;color:inherit!important;font:inherit!important;letter-spacing:inherit!important;margin:0!important}
+</style>
+<!-- 12/1/2026 The sale page of The Far Messengers, the Immersive Edition, laid out as edition/stone-breath/ (its head, header,
+     page rules and footer); the body made by ~/far-messengers-edition/tools/build_sale.py. The price is Tony's number, $36 (PRICE
+     below). The buy button's address is BUY below: empty until the store product exists (the button then stays where it is). -->
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav wrap wrap--wide" aria-label="Primary">
+      <a class="brand" href="/"><img class="brand__logo" src="/assets/img/author-logo.png?v=2" alt="AncestralWatch logo" width="716" height="676"><span class="brand__wm">Ancestral<span class="brand__mark">Watch</span></span></a>
+      <button class="nav__toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Menu">☰</button>
+      <ul class="nav__links" id="primary-nav" data-open="false">
+        <li><a href="/">Home</a></li>
+        <li><a href="/lamplight/">Reading Room</a></li>
+        <li class="has-menu">
+          <button aria-expanded="false" aria-haspopup="true">The Series</button>
+          <ul class="menu">
+            <li><a href="/series/"><span class="menu__num">All</span> The Series</a></li>
+            <li><a href="/series/stone-breath/"><span class="menu__num">I</span> Stone Breath</a></li>
+            <li><a href="/series/the-council-fire/"><span class="menu__num">III</span> The Council Fire</a></li>
+            <li><a href="/series/the-far-messengers/"><span class="menu__num">IV</span> The Far Messengers</a></li>
+            <li><a href="/reader/"><span class="menu__num">&mdash;</span> The Reader</a></li>
+          <li><a href="/start-here/">Start Here</a></li><li><a href="/read/stone-breath/">Read Free</a></li></ul>
+        </li>
+        <li><a href="/tools/">The Tools</a></li><li><a href="https://tribeawaken.com/" target="_blank" rel="noopener">TribeAwaken ↗</a></li>
+        <li><a href="/stories/">Stories</a></li><li><a href="/research/">Research</a></li>
+        <li><a href="/author/">The Author</a></li>
+        <li><a class="lang-toggle" href="/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a class="lang-toggle" href="/lt/" hreflang="lt" lang="lt" style="border-left:0;padding-left:0;">Lietuvių</a></li>
+        <li class="nav__cta"><a class="btn btn--primary" href="https://payhip.com/b/GQ9iA" target="_blank" rel="noopener">Get the Book</a></li>
+      </ul>
+    </nav>
+
+  <div class="aw-langbar" aria-label="Languages">
+    <div class="wrap wrap--wide aw-langbar__in">
+      <p class="aw-langbar__lbl">
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 2.6 15 0 18M12 3c-2.6 2.6-2.6 15 0 18"/>
+        </svg><span>Read in</span>
+      </p>
+      <a href="/" data-lang="en" hreflang="en">English</a>
+      <a href="/ja/" data-lang="/ja/" hreflang="ja" lang="ja">日本語</a>
+      <a href="/lt/" data-lang="/lt/" hreflang="lt" lang="lt">Lietuvių</a>
+      <a class="aw-langbar__mail" href="mailto:wisdom@ancestralwatch.com">wisdom@ancestralwatch.com</a>
+    </div>
+  </div>
+  </header>
+
+  <main id="main" class="ie">
+
+    <section class="ie-hero">
+      <div class="wrap">
+        <div>
+          <p class="ie-k">Book Four &middot; The Ancestral Watch</p>
+          <h1>The Far Messengers <span>the Immersive Edition</span></h1>
+          <p class="ie-hero__lead">The whole book, read to you by a cast of voices, with the words lighting as they are read. Fifty-two parts. Six hours and twenty-three minutes.</p>
+          <div class="ie-hero__btns">
+            <a class="btn btn--primary btn--lg" href="https://ancestralpeaks.com/far-messengers/" target="_blank" rel="noopener">Listen to the opening, free</a>
+            <a class="btn btn--ghost btn--lg" href="#price">The edition, <span data-price>$36</span></a>
+          </div>
+        </div>
+        <div class="ie-hero__cover">
+          <img src="cover.jpg" width="800" height="1200" fetchpriority="high" alt="Cover of The Far Messengers by Tony Skrel&#363;nas">
+        </div>
+      </div>
+    </section>
+
+    <section id="inside">
+      <div class="wrap">
+        <p class="ie-k">What is inside</p>
+        <h2>Read it the way you would listen.</h2>
+        <p>One session at a sitting, with the light going down.</p>
+        <ul class="ie-inside">
+          <li><i>I</i><b>The book, alive</b><span>The whole book read by a cast of voices: fifty-two parts, six hours and twenty-three minutes. Press play and it reads on. It keeps your place.</span></li>
+          <li><i>II</i><b>Read along</b><span>The words lighting up as they are read.</span></li>
+          <li><i>III</i><b>Yours to keep</b><span>The e-book, to read anywhere, and the whole audiobook in one file with the chapters marked, to save and play on anything.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="ie-quote">
+      <div class="wrap">
+        <blockquote>&ldquo;The island is out there. It is always out there. But you have to be quiet enough to feel it bending the water under you.&rdquo;
+          <cite>That is what this book is for.</cite></blockquote>
+      </div>
+    </section>
+
+    <section class="ie-book">
+      <div class="wrap">
+        <p class="ie-k">The book</p>
+<p>The seasons stopped keeping their old appointments. The coastlines started moving. The harvests came in wrong. More people than at any time in recorded history began living in alarm.</p>
+<p>And in the middle of all of it, there were people who were not coming apart. Their households were in order. They laughed easily, gave outward, and carried their ancestors’ knowledge as working equipment rather than heritage. They lived in abundance while the world argued about scarcity.</p>
+<p>Society had started calling them what an older world called them. Far messengers.</p>
+<p>In the first week of September, two hundred and forty people reached a valley in Switzerland where the ice used to be. More had been sent. Not everyone sent arrives, in these years — and the record keeps their empty seats. It was the last such gathering. Nobody said last. Everybody worked like it.</p>
+<p>The woman who convened the world had asked herself a question. Who in the world has actually done this before? Not modeled it. Done it. Come through the end of a world and arrived on the other side still a people.</p>
+<p>Two of them had been invited by name. She keeps the songs of a forest and lake people who kept them through occupations that tried to erase both, and she crosses deserts on foot as her training ground. He can find an island he cannot see by lying in the hull of a canoe and reading the swell through his back. They had never met. In this book they are in the same room for seven days.</p>
+<p>When the invitation came, the islands did not ask who wanted to go. They asked who could carry.</p>
+<p>There is a good chance you came to this book at the end of a day that took more out of you than it gave back. You are not imagining it. We built a world that rings the alarm all day. It did not make you weak. It made you unable.</p>
+<p>The people in this book are not calm because their lives are easy. Every one of them learned the same thing: You do not make the calm out there. You spend what you already stored. Which means the day to begin is an ordinary one, when nothing is wrong. Possibly today.</p>
+<p>We kept the cargo and we lost the carry. We have more knowledge than any generation in history and we are losing the human capacity to receive it, hold it, and hand it on. It is solvable the way it has always been solved: one person who knows how to do something, sitting next to one person who wants to learn, for long enough that it goes in. That is all a far messenger ever was. Not a hero. A person who was carried, who is now carrying, for people they will not meet.</p>
+<p>The people are invented. The songs are real, and were sung at real cost. The star navigation is real, and there are very few left who can do it. And the practices — the stone in the hand, the counted breath, the softened eye, the going still to remember — are real, tested longer than any written record, and they are the reason this book exists.</p>
+<p>This volume is assembled from the official proceedings, from broadcast recordings, and from material contributed afterward by those present. Read it the way you would listen. One session at a sitting, with the light going down. At the back, seven short pieces for saying out loud: five for a child, two for someone old. And seven disciplines, drawn from the record.</p>
+        <div class="ie-about"><p class="ie-k">About the author</p><p>Tony Skrelūnas is a metamodernist writer. He served as head of economic development for a small nation and as director of a conservation program that worked with tribes around the world to save culture and farming traditions. He is now a PhD candidate in human performance and resilience. Economy, living tradition and the science of resilience: the background a future-proofing book calls for.</p></div>
+      </div>
+    </section>
+
+    <section id="parts">
+      <div class="wrap">
+        <p class="ie-k">The book, in order</p>
+        <h2>Fifty-two parts, six hours and twenty-three minutes.</h2>
+        <p>The first four parts are open to everyone.</p>
+        <ol class="ie-path">
+<li class="ie-day ie-day--open"><span class="ie-dot" aria-hidden="true"></span>
+<p class="ie-day__k">Parts 1 to 4 <b>Open to everyone</b></p>
+<h3>Far Messengers</h3>
+<p class="ie-day__more">The Line; If You Are Tired; Why I Tell It This Way. The opening of the book, read by the cast, 10 minutes, with the words lighting as they are read.</p>
+<a class="btn btn--primary" href="https://ancestralpeaks.com/far-messengers/" target="_blank" rel="noopener">Listen to the opening, free</a></li>
+<li class="ie-day"><span class="ie-dot" aria-hidden="true"></span>
+<p class="ie-day__k">Part 5 <i>In the edition</i></p>
+<h3>We Sit First</h3></li>
+<li class="ie-day"><span class="ie-dot" aria-hidden="true"></span>
+<p class="ie-day__k">Part 6 <i>In the edition</i></p>
+<h3>Before</h3></li>
+<li class="ie-day"><span class="ie-dot" aria-hidden="true"></span>
+<p class="ie-day__k">Part 7 <i>In the edition</i></p>
+<h3>A Note on the Recordings</h3></li>
+<li class="ie-day"><span class="ie-dot" aria-hidden="true"></span>
+<p class="ie-day__k">Part 8 <i>In the edition</i></p>
+<h3>Hold Your Line</h3></li>
+<li class="ie-day"><span class="ie-dot" aria-hidden="true"></span>
+<p class="ie-day__k">Part 9 <i>In the edition</i></p>
+<h3>Before the First Stroke</h3></li>
+<li class="ie-day"><span class="ie-dot" aria-hidden="true"></span>
+<p class="ie-day__k">Part 10 <i>In the edition</i></p>
+<h3>The Sending</h3></li>
+<li class="ie-day"><span class="ie-dot" aria-hidden="true"></span>
+<p class="ie-day__k">Part 11 <i>In the edition</i></p>
+<h3>The Wanting</h3></li>
+<li class="ie-day"><span class="ie-dot" aria-hidden="true"></span>
+<p class="ie-day__k">Part 12 <i>In the edition</i></p>
+<h3>The Crossing · Open Water</h3></li>
+<li class="ie-day"><span class="ie-dot" aria-hidden="true"></span>
+<p class="ie-day__k">Part 13 <i>In the edition</i></p>
+<h3>The Wanting, Part Two</h3></li>
+<li class="ie-day"><span class="ie-dot" aria-hidden="true"></span>
+<p class="ie-day__k">Part 14 <i>In the edition</i></p>
+<h3>The Line Behind You</h3></li>
+<li class="ie-day"><span class="ie-dot" aria-hidden="true"></span>
+<p class="ie-day__k">Part 15 <i>In the edition</i></p>
+<h3>The Crossing · The Night He Went Still</h3></li>
+<li class="ie-day"><span class="ie-dot" aria-hidden="true"></span>
+<p class="ie-day__k">Part 16 <i>In the edition</i></p>
+<h3>The Crossing · Landfalls</h3></li>
+<li class="ie-day"><span class="ie-dot" aria-hidden="true"></span>
+<p class="ie-day__k">Part 17 <i>In the edition</i></p>
+<h3>What Almost Went</h3></li>
+<li class="ie-day"><span class="ie-dot" aria-hidden="true"></span>
+<p class="ie-day__k">Part 18 <i>In the edition</i></p>
+<h3>The Crossing · The Dry Spring at Sea</h3></li>
+<li class="ie-day"><span class="ie-dot" aria-hidden="true"></span>
+<p class="ie-day__k">Part 19 <i>In the edition</i></p>
+<h3>The Crossing · The Last Train</h3></li>
+<li class="ie-day"><span class="ie-dot" aria-hidden="true"></span>
+<p class="ie-day__k">Part 20 <i>In the edition</i></p>
+<h3>Day One</h3></li>
+<li class="ie-day"><span class="ie-dot" aria-hidden="true"></span>
+<p class="ie-day__k">Part 21 <i>In the edition</i></p>
+<h3>The First Fire</h3></li>
+<li class="ie-day"><span class="ie-dot" aria-hidden="true"></span>
+<p class="ie-day__k">Part 22 <i>In the edition</i></p>
+<h3>Day Two</h3></li>
+<li class="ie-day"><span class="ie-dot" aria-hidden="true"></span>
+<p class="ie-day__k">Part 23 <i>In the edition</i></p>
+<h3>The Meeting</h3></li>
+<li class="ie-day"><span class="ie-dot" aria-hidden="true"></span>
+<p class="ie-day__k">Part 24 <i>In the edition</i></p>
+<h3>Day Three</h3></li>
+<li class="ie-day"><span class="ie-dot" aria-hidden="true"></span>
+<p class="ie-day__k">Part 25 <i>In the edition</i></p>
+<h3>What It Actually Produces</h3></li>
+<li class="ie-day"><span class="ie-dot" aria-hidden="true"></span>
+<p class="ie-day__k">Part 26 <i>In the edition</i></p>
+<h3>What a Day Looks Like</h3></li>
+<li class="ie-day"><span class="ie-dot" aria-hidden="true"></span>
+<p class="ie-day__k">Part 27 <i>In the edition</i></p>
+<h3>The Ones Who Carried Words</h3></li>
+<li class="ie-day"><span class="ie-dot" aria-hidden="true"></span>
+<p class="ie-day__k">Part 28 <i>In the edition</i></p>
+<h3>Day Four</h3></li>
+<li class="ie-day"><span class="ie-dot" aria-hidden="true"></span>
+<p class="ie-day__k">Part 29 <i>In the edition</i></p>
+<h3>The Night Country</h3></li>
+<li class="ie-day"><span class="ie-dot" aria-hidden="true"></span>
+<p class="ie-day__k">Part 30 <i>In the edition</i></p>
+<h3>The Work and the Money</h3></li>
+<li class="ie-day"><span class="ie-dot" aria-hidden="true"></span>
+<p class="ie-day__k">Part 31 <i>In the edition</i></p>
+<h3>Day Five</h3></li>
+<li class="ie-day"><span class="ie-dot" aria-hidden="true"></span>
+<p class="ie-day__k">Part 32 <i>In the edition</i></p>
+<h3>The Ones Who Need to Be Above</h3></li>
+<li class="ie-day"><span class="ie-dot" aria-hidden="true"></span>
+<p class="ie-day__k">Part 33 <i>In the edition</i></p>
+<h3>The Ones Who Taught Us</h3></li>
+<li class="ie-day"><span class="ie-dot" aria-hidden="true"></span>
+<p class="ie-day__k">Part 34 <i>In the edition</i></p>
+<h3>The Last Voyage</h3></li>
+<li class="ie-day"><span class="ie-dot" aria-hidden="true"></span>
+<p class="ie-day__k">Part 35 <i>In the edition</i></p>
+<h3>Day Six</h3></li>
+<li class="ie-day"><span class="ie-dot" aria-hidden="true"></span>
+<p class="ie-day__k">Part 36 <i>In the edition</i></p>
+<h3>Raising One</h3></li>
+<li class="ie-day"><span class="ie-dot" aria-hidden="true"></span>
+<p class="ie-day__k">Part 37 <i>In the edition</i></p>
+<h3>What You Think Is Coming</h3></li>
+<li class="ie-day"><span class="ie-dot" aria-hidden="true"></span>
+<p class="ie-day__k">Part 38 <i>In the edition</i></p>
+<h3>Day Six · Evening</h3></li>
+<li class="ie-day"><span class="ie-dot" aria-hidden="true"></span>
+<p class="ie-day__k">Part 39 <i>In the edition</i></p>
+<h3>What We Carry</h3></li>
+<li class="ie-day"><span class="ie-dot" aria-hidden="true"></span>
+<p class="ie-day__k">Part 40 <i>In the edition</i></p>
+<h3>Day Seven</h3></li>
+<li class="ie-day"><span class="ie-dot" aria-hidden="true"></span>
+<p class="ie-day__k">Part 41 <i>In the edition</i></p>
+<h3>How Do I Know It’s Working</h3></li>
+<li class="ie-day"><span class="ie-dot" aria-hidden="true"></span>
+<p class="ie-day__k">Part 42 <i>In the edition</i></p>
+<h3>Day Seven · The Closing</h3></li>
+<li class="ie-day"><span class="ie-dot" aria-hidden="true"></span>
+<p class="ie-day__k">Part 43 <i>In the edition</i></p>
+<h3>After</h3></li>
+<li class="ie-day"><span class="ie-dot" aria-hidden="true"></span>
+<p class="ie-day__k">Part 44 <i>In the edition</i></p>
+<h3>For Reading Aloud</h3></li>
+<li class="ie-day"><span class="ie-dot" aria-hidden="true"></span>
+<p class="ie-day__k">Part 45 <i>In the edition</i></p>
+<h3>Five for a Child</h3></li>
+<li class="ie-day"><span class="ie-dot" aria-hidden="true"></span>
+<p class="ie-day__k">Part 46 <i>In the edition</i></p>
+<h3>Two for Someone Old</h3></li>
+<li class="ie-day"><span class="ie-dot" aria-hidden="true"></span>
+<p class="ie-day__k">Part 47 <i>In the edition</i></p>
+<h3>Appendix I</h3></li>
+<li class="ie-day"><span class="ie-dot" aria-hidden="true"></span>
+<p class="ie-day__k">Part 48 <i>In the edition</i></p>
+<h3>Appendix II</h3></li>
+<li class="ie-day"><span class="ie-dot" aria-hidden="true"></span>
+<p class="ie-day__k">Part 49 <i>In the edition</i></p>
+<h3>A Final Word</h3></li>
+<li class="ie-day"><span class="ie-dot" aria-hidden="true"></span>
+<p class="ie-day__k">Part 50 <i>In the edition</i></p>
+<h3>The Institute</h3></li>
+<li class="ie-day"><span class="ie-dot" aria-hidden="true"></span>
+<p class="ie-day__k">Part 51 <i>In the edition</i></p>
+<h3>The Ancestral Watch</h3></li>
+<li class="ie-day"><span class="ie-dot" aria-hidden="true"></span>
+<p class="ie-day__k">Part 52 <i>In the edition</i></p>
+<h3>About the Author</h3></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="ie-price" id="price">
+      <div class="wrap">
+        <p class="ie-orn" aria-hidden="true">&#9670;&#9670;&#9670;</p>
+        <div class="ie-price__card" style="margin-top:2rem">
+          <p class="ie-k">The Far Messengers</p>
+          <p class="ie-price__n"><span data-price>$36</span> <small>the Immersive Edition, one time</small></p>
+          <ul>
+            <li>The whole book read by a cast of voices: 52 parts, 6 hours 23 minutes</li>
+            <li>The read-along, with the words lit as they are read</li>
+            <li>The audiobook in one file with chapter marks, yours to keep</li>
+            <li>The e-book</li>
+          </ul>
+          <a class="btn btn--primary btn--lg" href="#price" id="ie-buy" aria-disabled="true">Read it immersive, <span data-price>$36</span></a>
+          <p class="ie-note">Your own link comes on your receipt. Tap it and the whole edition opens at once, on any phone or computer. Nothing to type.</p>
+          <p class="ie-note"><b>A gift</b>Send them your link: forward the receipt, or write the link in a card. It opens for them.</p>
+          <p class="ie-note">Already have it? <a href="https://ancestralpeaks.com/far-messengers/">Open your edition</a>.</p>
+          <p class="ie-note">The e-book alone is $20.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap wrap--wide">
+      <div class="footer__grid">
+        <div>
+          <p class="footer__brand">AncestralWatch</p>
+          <p class="footer__tag">Instructions, carried.</p>
+          <p style="margin-top: var(--space-2); max-width: 34ch;">The home of The Ancestral Watch Series by Tony Skrelūnas.</p>
+        </div>
+        <div>
+          <h4>The Series</h4>
+          <ul>
+            <li><a href="/series/stone-breath/">Stone Breath</a></li>
+            <li><a href="/series/the-council-fire/">The Council Fire</a></li>
+            <li><a href="/series/">All four books</a></li>
+            <li><a href="/tools/">The free Tools</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="/far-messengers/">The Far Messengers (brand)</a></li>
+            <li><a href="/author/">The Author</a></li>
+            <li><a href="/stories/">Stories</a></li><li><a href="/research/">Research</a></li>
+            <li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/lt/" hreflang="lt" lang="lt">Lietuvių</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__legal">
+        <span>© 2026 Ancestral Watch · Tony Skrelūnas. All rights reserved.</span>
+        <span>Instructions, carried.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js?v=11" defer></script>
+<script>
+(function(){
+  var PRICE = '$36';   // the edition's price on this page: Tony's number (12/1/2026)
+  document.querySelectorAll('[data-price]').forEach(function(s){ s.textContent = PRICE; });
+  // THE ONE PLACE the buy button gets its address: the store product's link. Empty until the product exists;
+  // while it is empty the button stays where it is.
+  var BUY = '';
+  var buy = document.getElementById('ie-buy');
+  if (BUY) { buy.href = BUY; buy.removeAttribute('aria-disabled'); }
+  else buy.addEventListener('click', function(e){ e.preventDefault(); });
+})();
+</script>
+<!-- 12/1/2026: the sign-up wall on every page (Tony: "even ancestral watch should require signup after 45 secs") -->
+<script src="/js/aw-gate.js?v=1" defer></script>
+</body>
+</html>
