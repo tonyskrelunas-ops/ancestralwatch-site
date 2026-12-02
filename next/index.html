@@ -53,6 +53,30 @@ h1,h2,h3,h4{font-family:"Fraunces",Georgia,serif;font-weight:800;letter-spacing:
 .todayline .wrap{display:flex;align-items:baseline;justify-content:center;gap:14px;flex-wrap:wrap;padding-top:16px;padding-bottom:16px;text-align:center}
 .todayline q{font:500 italic clamp(1.15rem,2vw,1.5rem)/1.3 "Fraunces",Georgia,serif;quotes:"“" "”"}
 @media (max-width:760px){.dateline{justify-content:center;text-align:center}.dateline span:last-child{display:none}}
+.adlabel{display:block;text-align:center;font:600 .6rem/1 "Hanken Grotesk",Arial,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--mute);margin:0 0 6px}
+.ad{display:block;text-decoration:none;border:3px double var(--ink);padding:18px 18px 16px;text-align:center;background:var(--paper)}
+.ad:hover{outline:2px solid var(--red);outline-offset:2px}
+.ad h4{font:900 clamp(1.5rem,2.4vw,2.1rem)/1.02 "Fraunces",Georgia,serif;margin:6px 0 8px;letter-spacing:-.01em}
+.ad p{margin:0 0 8px;font-size:.95rem;line-height:1.45}
+.ad .cta{display:inline-block;margin-top:6px;padding:9px 14px;background:var(--ink);color:var(--paper);font:700 .7rem/1 "Hanken Grotesk",Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.ad .url{display:block;margin-top:8px;font:700 .68rem/1 "Hanken Grotesk",Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--red)}
+.ad img{width:100%;margin:8px 0 10px}
+.ad-amm{margin:26px 0 0;background:var(--ink);color:var(--paper);border-color:var(--ink);padding:26px 24px;display:grid;grid-template-columns:1.3fr 1fr;gap:26px;align-items:center;text-align:left}
+.ad-amm .mh{font:900 clamp(2rem,4.6vw,3.6rem)/.95 "Fraunces",Georgia,serif;letter-spacing:-.02em;color:#fbf5e7}
+.ad-amm .tag{font:500 italic clamp(1.1rem,1.8vw,1.4rem)/1.3 "Fraunces",Georgia,serif;color:#d9b25a;margin-top:10px}
+.ad-amm p{color:#e9dfca;font-size:1rem}
+.ad-amm .eds{font:700 .7rem/1.6 "Hanken Grotesk",Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#d9b25a}
+.ad-amm .cta{background:#d9b25a;color:var(--ink)}
+.ad-pair{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:8px}
+.ad-red h4{color:var(--red)}
+.ad-im .prices{display:flex;justify-content:center;gap:18px;margin:6px 0 4px;font:800 1.05rem "Fraunces",Georgia,serif}
+.notices{border-top:3px double var(--rule);margin-top:34px;padding-top:16px}
+.notices h2{font-size:1.9rem;margin:6px 0 12px}
+.notices-grid{column-count:3;column-gap:28px;column-rule:1px solid rgba(23,19,15,.3)}
+.notice{break-inside:avoid;margin:0 0 14px;font-size:.95rem;line-height:1.45}
+.notice b{font:800 .78rem/1.3 "Hanken Grotesk",Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.notice a{color:var(--red)}
+@media (max-width:860px){.ad-amm{grid-template-columns:1fr}.ad-pair{grid-template-columns:1fr}.notices-grid{column-count:1}}
 /* front page */
 .front{display:grid;grid-template-columns:250px 1fr 300px;gap:0;margin-top:34px;border-top:3px double var(--rule)}
 .front>*{padding:22px 26px 30px}
@@ -259,7 +283,8 @@ footer ul{list-style:none;margin:8px 0 0;padding:0}
       <a class="book" href="#council-fire"><img src="/assets/img/council-fire-cover.jpg" alt="The Council Fire cover" width="820" height="1230"><div><b>The Council Fire</b><span>Twelve keepers, and a pact for those who come after.</span><em>Book Three · Out now</em></div></a>
       <a class="book" href="#far-messengers"><img src="/assets/img/far-messengers-cover.jpg" alt="The Far Messengers cover" width="820" height="1230"><div><b>The Far Messengers</b><span>Seven days, one stage, the oldest human knowledge.</span><em>Book Four · Out now</em></div></a>
       <a class="book" href="#reader"><img src="/assets/img/living-as-a-far-messenger-cover.jpg" alt="Living as a Far Messenger cover" width="1000" height="1491"><div><b>Living as a Far Messenger</b><span>The practice, distilled for leaders.</span><em>The Executive Reader · $35</em></div></a>
-      <figure style="margin:18px 0 0"><img class="spot" src="art/fm/stone-gold-seam.jpg" alt="Drawing: a smooth stone with a gold seam"><figcaption class="cap">The stone in the hand. Drawing from The Far Messengers.</figcaption></figure>
+      <div style="margin-top:20px"><span class="adlabel">Advertisement</span>
+      <a class="ad ad-red" href="https://ancestralpeaks.com"><span class="k">Ancestral Peaks</span><h4>Rest first.</h4><p>Nothing is asked of you here.</p><img src="https://ancestralpeaks.com/media/img/peaks-lake-sunset-2000.jpg" alt="The San Francisco Peaks at sundown" loading="lazy"><p>A stone in the hand, a counted breath, and a story each morning. First Light: two minutes before the phone, in your inbox at 5:30.</p><span class="cta">Come in</span><span class="url">ancestralpeaks.com</span></a></div>
     </aside>
   </div>
 
@@ -307,6 +332,8 @@ footer ul{list-style:none;margin:8px 0 0;padding:0}
       </div>
     </article>
   </div>
+  <div style="margin-top:30px"><span class="adlabel">Advertisement</span>
+  <a class="ad ad-amm" href="https://tribeawaken.com/magazine/"><div><div class="mh">Abundance Mindset Magazine</div><div class="tag">Good news, chosen as medicine.</div></div><div><p>Every morning Tony Skrelūnas reads the world and keeps what is worth carrying: people around the world building, healing, and remembering. Come back tomorrow; the fire has been tended.</p><p class="eds">Free, every morning · English · Español · 日本語 · Lietuvių · India</p><span class="cta">Read this morning’s edition</span></div></a></div>
   <section class="features" aria-label="Features">
     <p class="k">Features</p>
     <div class="feat-grid">
@@ -318,6 +345,10 @@ footer ul{list-style:none;margin:8px 0 0;padding:0}
       <a class="feat" href="/next/stories/ancestral-peaks/"><img src="https://ancestralpeaks.com/media/img/peaks-lake-sunset-2000.jpg" alt="The San Francisco Peaks at sundown" loading="lazy"><p class="k">The practice behind the books</p><h3>Before the Phone, a Stone and a Counted Breath</h3><p>Ancestral Peaks is where the tools of the novels are practiced, two minutes each weekday before the phone.</p></a>
     </div>
   </section>
+  <div class="ad-pair">
+    <div><span class="adlabel">Advertisement</span><a class="ad ad-im" href="/edition/the-far-messengers/"><span class="k">The Immersive Editions</span><h4>Hear it. Read it. At once.</h4><p>The whole book, the words lighting as they are read, with every tool, reading-group pages and study sheets beside it.</p><div class="prices"><span>Stone Breath $29</span><span>The Far Messengers $36</span></div><span class="cta">See the editions</span><span class="url">ancestralwatch.com/edition</span></a></div>
+    <div><span class="adlabel">Advertisement</span><a class="ad" href="https://tribeawaken.com/keynotes/"><span class="k">Keynotes &amp; talks</span><h4>The far messengers, told in the room.</h4><p>Keynotes, commencements and workshops with Tony Skrelūnas, told as a story, the way it was always carried. No slides.</p><p>He gave the PhD commencement address at Prescott College in 2025.</p><span class="cta">Bring the talk to your room</span><span class="url">tribeawaken.com/keynotes</span></a></div>
+  </div>
   <section class="shelves" id="shelves" aria-label="Where to find the books">
     <p class="k">On the shelves</p>
     <p class="shelf-list">Barnes &amp; Noble <i>·</i> Apple Books <i>·</i> Kobo <i>·</i> Bookshop.org <i>·</i> Everand <i>·</i> Tolino <i>·</i> Fable <i>·</i> Smashwords <i>·</i> Vivlio <i>·</i> Gardners <i>·</i> BorrowBox</p>
@@ -397,6 +428,18 @@ footer ul{list-style:none;margin:8px 0 0;padding:0}
     <div class="maps">
       <figure style="margin:0"><img src="art/fm/map-empty-quarter.jpg" alt="Map: the Empty Quarter" loading="lazy"><figcaption class="cap">The Empty Quarter. Map from The Far Messengers.</figcaption></figure>
       <figure style="margin:0"><img src="art/fm/map-great-triangle.jpg" alt="Map: the Great Triangle of the Pacific" loading="lazy"><figcaption class="cap">The Great Triangle. Map from The Far Messengers.</figcaption></figure>
+    </div>
+  </section>
+  <section class="notices" aria-label="Notices">
+    <p class="k">Notices</p><h2>Classifieds</h2>
+    <div class="notices-grid">
+      <p class="notice"><b>Free.</b> Five chapters from three of the books, to read or to hear in a masculine or a feminine voice. <a href="#free">Read them here.</a></p>
+      <p class="notice"><b>The Stone Breath.</b> In four, hold four, out six, hold four. Three rounds, one minute. Costs nothing, works standing still. <a href="/tools/">Learn it.</a></p>
+      <p class="notice"><b>Reading circles.</b> The Council Fire is marked into twenty-six evenings for reading aloud, with three questions for after each one. <a href="/next/the-council-fire/#evenings">See the Evenings.</a></p>
+      <p class="notice"><b>For leaders.</b> Living as a Far Messenger, the Executive Reader: seventy illustrated pages, eleven worksheets. Read it in a sitting. Write in it for a year. <a href="https://payhip.com/b/7slqZ">$35.</a></p>
+      <p class="notice"><b>Coming.</b> Book Two of The Ancestral Watch, <i>The Unlost Code: Finding Your Way Back</i>.</p>
+      <p class="notice"><b>In stores.</b> Barnes &amp; Noble, Apple Books, Kobo, Bookshop.org, Everand and more. <a href="#shelves">Where to find them.</a></p>
+      <p class="notice"><b>Write to the author.</b> Readers, booksellers, translators. The address goes straight to him. <a href="mailto:wisdom@ancestralwatch.com">wisdom@ancestralwatch.com</a></p>
     </div>
   </section>
 </div>
