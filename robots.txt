@@ -1,4 +1,8 @@
 User-agent: *
-Allow: /
+Disallow: /_review/
+Disallow: /versions/
+Disallow: /series/stone-breath/compare/
+Disallow: /series/stone-breath/edition-preview/
+Disallow: /thanks/
 
 Sitemap: https://ancestralwatch.com/sitemap.xml

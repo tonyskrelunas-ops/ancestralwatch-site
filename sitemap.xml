@@ -1,57 +1,423 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://ancestralwatch.com/</loc><lastmod>2026-08-07</lastmod><priority>1.0</priority></url>
-  <url><loc>https://ancestralwatch.com/author/</loc><lastmod>2026-08-07</lastmod><priority>0.7</priority></url>
-  <url><loc>https://ancestralwatch.com/far-messengers/</loc><lastmod>2026-08-07</lastmod><priority>0.7</priority></url>
-  <url><loc>https://ancestralwatch.com/ja/</loc><lastmod>2026-08-07</lastmod><priority>0.7</priority></url>
-  <url><loc>https://ancestralwatch.com/ja/garden-as-practice/</loc><lastmod>2026-08-07</lastmod><priority>0.7</priority></url>
-  <url><loc>https://ancestralwatch.com/ja/koi-and-the-dragon-gate/</loc><lastmod>2026-08-07</lastmod><priority>0.7</priority></url>
-  <url><loc>https://ancestralwatch.com/ja/the-arched-bridge/</loc><lastmod>2026-08-07</lastmod><priority>0.7</priority></url>
-  <url><loc>https://ancestralwatch.com/ja/the-sound-of-water/</loc><lastmod>2026-08-07</lastmod><priority>0.7</priority></url>
-  <url><loc>https://ancestralwatch.com/ja/torii-in-the-desert/</loc><lastmod>2026-08-07</lastmod><priority>0.7</priority></url>
-  <url><loc>https://ancestralwatch.com/lt/</loc><lastmod>2026-08-07</lastmod><priority>0.7</priority></url>
-  <url><loc>https://ancestralwatch.com/lt/blood-and-amber/</loc><lastmod>2026-08-07</lastmod><priority>0.7</priority></url>
-  <url><loc>https://ancestralwatch.com/lamplight/</loc><lastmod>2026-11-11</lastmod><priority>0.7</priority></url>
-  <url><loc>https://ancestralwatch.com/read/</loc><lastmod>2026-08-07</lastmod><priority>0.7</priority></url>
-  <url><loc>https://ancestralwatch.com/read/stone-breath/</loc><lastmod>2026-08-07</lastmod><priority>0.7</priority></url>
-  <url><loc>https://ancestralwatch.com/read/stone-breath/chapter-two/</loc><lastmod>2026-11-11</lastmod><priority>0.7</priority></url>
-  <url><loc>https://ancestralwatch.com/read/the-council-fire/</loc><lastmod>2026-11-11</lastmod><priority>0.7</priority></url>
-  <url><loc>https://ancestralwatch.com/read/the-council-fire/the-cascade/</loc><lastmod>2026-11-19</lastmod><priority>0.7</priority></url>
-  <url><loc>https://ancestralwatch.com/read/the-far-messengers/</loc><lastmod>2026-11-11</lastmod><priority>0.7</priority></url>
-  <url><loc>https://ancestralwatch.com/research/</loc><lastmod>2026-08-07</lastmod><priority>0.7</priority></url>
-  <url><loc>https://ancestralwatch.com/series/</loc><lastmod>2026-08-07</lastmod><priority>0.7</priority></url>
-  <url><loc>https://ancestralwatch.com/series/stone-breath/</loc><lastmod>2026-08-07</lastmod><priority>0.7</priority></url>
-  <url><loc>https://ancestralwatch.com/series/the-council-fire/</loc><lastmod>2026-11-26</lastmod><priority>0.7</priority></url>
-  <url><loc>https://ancestralwatch.com/series/the-council-fire/the-call/</loc><lastmod>2026-11-26</lastmod><priority>0.8</priority></url>
-  <url><loc>https://ancestralwatch.com/series/the-far-messengers/</loc><lastmod>2026-08-07</lastmod><priority>0.7</priority></url>
-  <url><loc>https://ancestralwatch.com/start-here/</loc><lastmod>2026-08-07</lastmod><priority>0.7</priority></url>
-  <url><loc>https://ancestralwatch.com/stories/</loc><lastmod>2026-08-07</lastmod><priority>0.7</priority></url>
-  <url><loc>https://ancestralwatch.com/stories/carry-without-stealing/</loc><lastmod>2026-08-07</lastmod><priority>0.7</priority></url>
-  <url><loc>https://ancestralwatch.com/stories/never-only-men/</loc><lastmod>2026-08-07</lastmod><priority>0.7</priority></url>
-  <url><loc>https://ancestralwatch.com/stories/the-calm-you-already-stored/</loc><lastmod>2026-08-07</lastmod><priority>0.7</priority></url>
-  <url><loc>https://ancestralwatch.com/tools/</loc><lastmod>2026-08-07</lastmod><priority>0.7</priority></url>
-  <url><loc>https://ancestralwatch.com/ja/torii-in-the-desert-ja/</loc></url>
-  <url><loc>https://ancestralwatch.com/lt/toris-aukstikalnes-dykumoje/</loc></url>
-  <url><loc>https://ancestralwatch.com/ja/blood-and-amber-ja/</loc></url>
-  <url><loc>https://ancestralwatch.com/lt/kraujas-ir-gintaras/</loc></url>
-  <url><loc>https://ancestralwatch.com/ja/the-calm-you-already-stored-ja/</loc></url>
-  <url><loc>https://ancestralwatch.com/lt/ramybes-ten-nesukursi/</loc></url>
-  <url><loc>https://ancestralwatch.com/ja/carry-without-stealing-ja/</loc></url>
-  <url><loc>https://ancestralwatch.com/lt/kaip-nesti-tradicija-jos-nepavagiant/</loc></url>
-  <url><loc>https://ancestralwatch.com/ja/read/</loc></url>
-  <url><loc>https://ancestralwatch.com/ja/read/stone-breath/</loc></url>
-  <url><loc>https://ancestralwatch.com/ja/read/stone-breath/chapter-two/</loc></url>
-  <url><loc>https://ancestralwatch.com/ja/read/the-council-fire/</loc></url>
-  <url><loc>https://ancestralwatch.com/ja/read/the-council-fire/the-cascade/</loc></url>
-  <url><loc>https://ancestralwatch.com/ja/read/the-far-messengers/</loc></url>
-  <url><loc>https://ancestralwatch.com/ja/never-only-men-ja/</loc></url>
-  <url><loc>https://ancestralwatch.com/lt/tolimieji-pasiuntiniai-niekada-nebuvo-vien-vyrai/</loc></url>
-  <url><loc>https://ancestralwatch.com/ja/garden-as-practice-ja/</loc></url>
-  <url><loc>https://ancestralwatch.com/lt/kodel-sodas-yra-dvasine-praktika/</loc></url>
-  <url><loc>https://ancestralwatch.com/ja/koi-and-the-dragon-gate-ja/</loc></url>
-  <url><loc>https://ancestralwatch.com/lt/koi-karpis-ir-drakono-vartai/</loc></url>
-  <url><loc>https://ancestralwatch.com/ja/the-arched-bridge-ja/</loc></url>
-  <url><loc>https://ancestralwatch.com/lt/arkinis-tiltas/</loc></url>
-  <url><loc>https://ancestralwatch.com/ja/the-sound-of-water-ja/</loc></url>
-  <url><loc>https://ancestralwatch.com/lt/vandens-garsas/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://ancestralwatch.com/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ancestralwatch.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ancestralwatch.com/ja/news/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://ancestralwatch.com/lt/news/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ancestralwatch.com/"/>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/author/</loc>
+    <lastmod>2026-11-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/edition/stone-breath/</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/edition/the-far-messengers/</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/far-messengers/</loc>
+    <lastmod>2026-11-11</lastmod>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/features/ancestral-peaks/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/features/immersive-editions/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/features/the-council-fire/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/features/the-far-messengers/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/features/tonas-and-austeja/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/ja/</loc>
+    <lastmod>2026-11-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ancestralwatch.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://ancestralwatch.com/lt/"/>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/ja/blood-and-amber-ja/</loc>
+    <lastmod>2026-11-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ancestralwatch.com/lt/blood-and-amber/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ancestralwatch.com/ja/blood-and-amber-ja/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://ancestralwatch.com/lt/kraujas-ir-gintaras/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ancestralwatch.com/lt/blood-and-amber/"/>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/ja/carry-without-stealing-ja/</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ancestralwatch.com/stories/carry-without-stealing/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ancestralwatch.com/ja/carry-without-stealing-ja/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://ancestralwatch.com/lt/kaip-nesti-tradicija-jos-nepavagiant/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ancestralwatch.com/stories/carry-without-stealing/"/>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/ja/garden-as-practice-ja/</loc>
+    <lastmod>2026-11-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ancestralwatch.com/ja/garden-as-practice/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ancestralwatch.com/ja/garden-as-practice-ja/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://ancestralwatch.com/lt/kodel-sodas-yra-dvasine-praktika/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ancestralwatch.com/ja/garden-as-practice/"/>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/ja/garden-as-practice/</loc>
+    <lastmod>2026-11-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ancestralwatch.com/ja/garden-as-practice/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ancestralwatch.com/ja/garden-as-practice-ja/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://ancestralwatch.com/lt/kodel-sodas-yra-dvasine-praktika/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ancestralwatch.com/ja/garden-as-practice/"/>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/ja/koi-and-the-dragon-gate-ja/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ancestralwatch.com/ja/koi-and-the-dragon-gate/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ancestralwatch.com/ja/koi-and-the-dragon-gate-ja/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://ancestralwatch.com/lt/koi-karpis-ir-drakono-vartai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ancestralwatch.com/ja/koi-and-the-dragon-gate/"/>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/ja/koi-and-the-dragon-gate/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ancestralwatch.com/ja/koi-and-the-dragon-gate/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ancestralwatch.com/ja/koi-and-the-dragon-gate-ja/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://ancestralwatch.com/lt/koi-karpis-ir-drakono-vartai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ancestralwatch.com/ja/koi-and-the-dragon-gate/"/>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/ja/never-only-men-ja/</loc>
+    <lastmod>2026-11-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ancestralwatch.com/stories/never-only-men/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ancestralwatch.com/ja/never-only-men-ja/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://ancestralwatch.com/lt/tolimieji-pasiuntiniai-niekada-nebuvo-vien-vyrai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ancestralwatch.com/stories/never-only-men/"/>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/ja/news/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ancestralwatch.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ancestralwatch.com/ja/news/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://ancestralwatch.com/lt/news/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ancestralwatch.com/"/>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/ja/read/</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ancestralwatch.com/read/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ancestralwatch.com/ja/read/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ancestralwatch.com/read/"/>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/ja/read/stone-breath/</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ancestralwatch.com/read/stone-breath/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ancestralwatch.com/ja/read/stone-breath/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ancestralwatch.com/read/stone-breath/"/>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/ja/read/stone-breath/chapter-two/</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ancestralwatch.com/read/stone-breath/chapter-two/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ancestralwatch.com/ja/read/stone-breath/chapter-two/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ancestralwatch.com/read/stone-breath/chapter-two/"/>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/ja/read/the-council-fire/</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ancestralwatch.com/read/the-council-fire/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ancestralwatch.com/ja/read/the-council-fire/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ancestralwatch.com/read/the-council-fire/"/>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/ja/read/the-council-fire/the-cascade/</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ancestralwatch.com/read/the-council-fire/the-cascade/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ancestralwatch.com/ja/read/the-council-fire/the-cascade/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ancestralwatch.com/read/the-council-fire/the-cascade/"/>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/ja/read/the-far-messengers/</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ancestralwatch.com/read/the-far-messengers/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ancestralwatch.com/ja/read/the-far-messengers/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ancestralwatch.com/read/the-far-messengers/"/>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/ja/the-arched-bridge-ja/</loc>
+    <lastmod>2026-11-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ancestralwatch.com/ja/the-arched-bridge/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ancestralwatch.com/ja/the-arched-bridge-ja/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://ancestralwatch.com/lt/arkinis-tiltas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ancestralwatch.com/ja/the-arched-bridge/"/>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/ja/the-arched-bridge/</loc>
+    <lastmod>2026-11-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ancestralwatch.com/ja/the-arched-bridge/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ancestralwatch.com/ja/the-arched-bridge-ja/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://ancestralwatch.com/lt/arkinis-tiltas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ancestralwatch.com/ja/the-arched-bridge/"/>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/ja/the-calm-you-already-stored-ja/</loc>
+    <lastmod>2026-11-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ancestralwatch.com/stories/the-calm-you-already-stored/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ancestralwatch.com/ja/the-calm-you-already-stored-ja/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://ancestralwatch.com/lt/ramybes-ten-nesukursi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ancestralwatch.com/stories/the-calm-you-already-stored/"/>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/ja/the-sound-of-water-ja/</loc>
+    <lastmod>2026-11-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ancestralwatch.com/ja/the-sound-of-water/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ancestralwatch.com/ja/the-sound-of-water-ja/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://ancestralwatch.com/lt/vandens-garsas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ancestralwatch.com/ja/the-sound-of-water/"/>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/ja/the-sound-of-water/</loc>
+    <lastmod>2026-11-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ancestralwatch.com/ja/the-sound-of-water/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ancestralwatch.com/ja/the-sound-of-water-ja/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://ancestralwatch.com/lt/vandens-garsas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ancestralwatch.com/ja/the-sound-of-water/"/>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/ja/torii-in-the-desert-ja/</loc>
+    <lastmod>2026-11-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ancestralwatch.com/ja/torii-in-the-desert/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ancestralwatch.com/ja/torii-in-the-desert-ja/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://ancestralwatch.com/lt/toris-aukstikalnes-dykumoje/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ancestralwatch.com/ja/torii-in-the-desert/"/>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/ja/torii-in-the-desert/</loc>
+    <lastmod>2026-11-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ancestralwatch.com/ja/torii-in-the-desert/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ancestralwatch.com/ja/torii-in-the-desert-ja/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://ancestralwatch.com/lt/toris-aukstikalnes-dykumoje/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ancestralwatch.com/ja/torii-in-the-desert/"/>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/lamplight/</loc>
+    <lastmod>2026-11-11</lastmod>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/lt/</loc>
+    <lastmod>2026-11-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ancestralwatch.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://ancestralwatch.com/lt/"/>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/lt/arkinis-tiltas/</loc>
+    <lastmod>2026-11-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ancestralwatch.com/ja/the-arched-bridge/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ancestralwatch.com/ja/the-arched-bridge-ja/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://ancestralwatch.com/lt/arkinis-tiltas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ancestralwatch.com/ja/the-arched-bridge/"/>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/lt/blood-and-amber/</loc>
+    <lastmod>2026-11-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ancestralwatch.com/lt/blood-and-amber/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ancestralwatch.com/ja/blood-and-amber-ja/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://ancestralwatch.com/lt/kraujas-ir-gintaras/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ancestralwatch.com/lt/blood-and-amber/"/>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/lt/kaip-nesti-tradicija-jos-nepavagiant/</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ancestralwatch.com/stories/carry-without-stealing/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ancestralwatch.com/ja/carry-without-stealing-ja/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://ancestralwatch.com/lt/kaip-nesti-tradicija-jos-nepavagiant/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ancestralwatch.com/stories/carry-without-stealing/"/>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/lt/kodel-sodas-yra-dvasine-praktika/</loc>
+    <lastmod>2026-11-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ancestralwatch.com/ja/garden-as-practice/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ancestralwatch.com/ja/garden-as-practice-ja/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://ancestralwatch.com/lt/kodel-sodas-yra-dvasine-praktika/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ancestralwatch.com/ja/garden-as-practice/"/>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/lt/koi-karpis-ir-drakono-vartai/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ancestralwatch.com/ja/koi-and-the-dragon-gate/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ancestralwatch.com/ja/koi-and-the-dragon-gate-ja/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://ancestralwatch.com/lt/koi-karpis-ir-drakono-vartai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ancestralwatch.com/ja/koi-and-the-dragon-gate/"/>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/lt/kraujas-ir-gintaras/</loc>
+    <lastmod>2026-11-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ancestralwatch.com/lt/blood-and-amber/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ancestralwatch.com/ja/blood-and-amber-ja/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://ancestralwatch.com/lt/kraujas-ir-gintaras/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ancestralwatch.com/lt/blood-and-amber/"/>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/lt/news/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ancestralwatch.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ancestralwatch.com/ja/news/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://ancestralwatch.com/lt/news/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ancestralwatch.com/"/>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/lt/ramybes-ten-nesukursi/</loc>
+    <lastmod>2026-11-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ancestralwatch.com/stories/the-calm-you-already-stored/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ancestralwatch.com/ja/the-calm-you-already-stored-ja/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://ancestralwatch.com/lt/ramybes-ten-nesukursi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ancestralwatch.com/stories/the-calm-you-already-stored/"/>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/lt/tolimieji-pasiuntiniai-niekada-nebuvo-vien-vyrai/</loc>
+    <lastmod>2026-11-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ancestralwatch.com/stories/never-only-men/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ancestralwatch.com/ja/never-only-men-ja/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://ancestralwatch.com/lt/tolimieji-pasiuntiniai-niekada-nebuvo-vien-vyrai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ancestralwatch.com/stories/never-only-men/"/>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/lt/toris-aukstikalnes-dykumoje/</loc>
+    <lastmod>2026-11-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ancestralwatch.com/ja/torii-in-the-desert/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ancestralwatch.com/ja/torii-in-the-desert-ja/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://ancestralwatch.com/lt/toris-aukstikalnes-dykumoje/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ancestralwatch.com/ja/torii-in-the-desert/"/>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/lt/vandens-garsas/</loc>
+    <lastmod>2026-11-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ancestralwatch.com/ja/the-sound-of-water/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ancestralwatch.com/ja/the-sound-of-water-ja/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://ancestralwatch.com/lt/vandens-garsas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ancestralwatch.com/ja/the-sound-of-water/"/>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/read/</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ancestralwatch.com/read/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ancestralwatch.com/ja/read/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ancestralwatch.com/read/"/>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/read/stone-breath/</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ancestralwatch.com/read/stone-breath/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ancestralwatch.com/ja/read/stone-breath/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ancestralwatch.com/read/stone-breath/"/>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/read/stone-breath/chapter-two/</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ancestralwatch.com/read/stone-breath/chapter-two/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ancestralwatch.com/ja/read/stone-breath/chapter-two/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ancestralwatch.com/read/stone-breath/chapter-two/"/>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/read/the-council-fire/</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ancestralwatch.com/read/the-council-fire/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ancestralwatch.com/ja/read/the-council-fire/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ancestralwatch.com/read/the-council-fire/"/>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/read/the-council-fire/the-cascade/</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ancestralwatch.com/read/the-council-fire/the-cascade/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ancestralwatch.com/ja/read/the-council-fire/the-cascade/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ancestralwatch.com/read/the-council-fire/the-cascade/"/>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/read/the-far-messengers/</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ancestralwatch.com/read/the-far-messengers/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ancestralwatch.com/ja/read/the-far-messengers/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ancestralwatch.com/read/the-far-messengers/"/>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/reader/</loc>
+    <lastmod>2026-11-11</lastmod>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/research/</loc>
+    <lastmod>2026-11-11</lastmod>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/series/</loc>
+    <lastmod>2026-11-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/series/stone-breath/</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/series/the-council-fire/</loc>
+    <lastmod>2026-11-26</lastmod>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/series/the-council-fire/the-call/</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/series/the-far-messengers/</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/start-here/</loc>
+    <lastmod>2026-11-11</lastmod>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/stories/</loc>
+    <lastmod>2026-11-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/stories/carry-without-stealing/</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ancestralwatch.com/stories/carry-without-stealing/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ancestralwatch.com/ja/carry-without-stealing-ja/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://ancestralwatch.com/lt/kaip-nesti-tradicija-jos-nepavagiant/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ancestralwatch.com/stories/carry-without-stealing/"/>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/stories/never-only-men/</loc>
+    <lastmod>2026-11-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ancestralwatch.com/stories/never-only-men/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ancestralwatch.com/ja/never-only-men-ja/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://ancestralwatch.com/lt/tolimieji-pasiuntiniai-niekada-nebuvo-vien-vyrai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ancestralwatch.com/stories/never-only-men/"/>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/stories/the-calm-you-already-stored/</loc>
+    <lastmod>2026-11-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ancestralwatch.com/stories/the-calm-you-already-stored/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ancestralwatch.com/ja/the-calm-you-already-stored-ja/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://ancestralwatch.com/lt/ramybes-ten-nesukursi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ancestralwatch.com/stories/the-calm-you-already-stored/"/>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/the-record/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://ancestralwatch.com/tools/</loc>
+    <lastmod>2026-11-20</lastmod>
+  </url>
 </urlset>
