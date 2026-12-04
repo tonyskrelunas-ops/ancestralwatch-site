@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://ancestralwatch.com/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://ancestralwatch.com/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://ancestralwatch.com/ja/news/"/>
     <xhtml:link rel="alternate" hreflang="lt" href="https://ancestralwatch.com/lt/news/"/>
@@ -17,6 +17,10 @@
     <lastmod>2026-12-01</lastmod>
   </url>
   <url>
+    <loc>https://ancestralwatch.com/edition/the-council-fire/</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
     <loc>https://ancestralwatch.com/edition/the-far-messengers/</loc>
     <lastmod>2026-12-01</lastmod>
   </url>
@@ -26,7 +30,7 @@
   </url>
   <url>
     <loc>https://ancestralwatch.com/features/ancestral-peaks/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://ancestralwatch.com/features/immersive-editions/</loc>
@@ -34,7 +38,7 @@
   </url>
   <url>
     <loc>https://ancestralwatch.com/features/the-council-fire/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://ancestralwatch.com/features/the-far-messengers/</loc>
@@ -108,7 +112,7 @@
   </url>
   <url>
     <loc>https://ancestralwatch.com/ja/news/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://ancestralwatch.com/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://ancestralwatch.com/ja/news/"/>
     <xhtml:link rel="alternate" hreflang="lt" href="https://ancestralwatch.com/lt/news/"/>
@@ -272,7 +276,7 @@
   </url>
   <url>
     <loc>https://ancestralwatch.com/lt/news/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://ancestralwatch.com/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://ancestralwatch.com/ja/news/"/>
     <xhtml:link rel="alternate" hreflang="lt" href="https://ancestralwatch.com/lt/news/"/>
@@ -370,7 +374,7 @@
   </url>
   <url>
     <loc>https://ancestralwatch.com/series/the-council-fire/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://ancestralwatch.com/series/the-council-fire/the-call/</loc>
