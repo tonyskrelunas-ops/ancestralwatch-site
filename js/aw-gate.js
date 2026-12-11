@@ -16,7 +16,7 @@
   var LIST = 'https://tribeawaken-capture.netlify.app/';
   // 11/12: the one members list (ancestralpeaks-members, Netlify Blobs) behind First Light and the letters.
   // A plain-text POST, so the browser sends it without asking first; it never holds up the sign-up.
-  var JOIN = 'https://ancestralpeaks-members.netlify.app/api/join';
+  var JOIN = 'https://members.ancestralpeaks.com/api/join';
   function joinList(name, email, source) {
     try { fetch(JOIN, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=UTF-8' }, body: JSON.stringify({ email: email, first: name || '', source: source, page: location.pathname }), keepalive: true }).catch(function () {}); } catch (e) {}
   }
