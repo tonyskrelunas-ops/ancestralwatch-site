@@ -34,7 +34,14 @@
     var em = f.querySelector('input[type=email],input[name=email]'); if (!em || !validEmail(em.value)) return;
     var bot = f.querySelector('input[name=botcheck]'); if (bot && bot.checked) return;
     var nm = f.querySelector('input[name=name],input[name=first_name],input[name="fields[name]"]');
-    if (!f.querySelector('[name=message]')) joinList(nm ? nm.value : '', em.value.trim(), 'aw-form' + location.pathname.replace(/\/$/, '').replace(/\//g, '-'));   // a sign-up, not a question
+    if (!f.querySelector('[name=message]')) {   // a sign-up, not a question
+      var src = 'aw-form' + location.pathname.replace(/\/$/, '').replace(/\//g, '-');
+      joinList(nm ? nm.value : '', em.value.trim(), src);
+      // 12/15/2026 (Tony: "Folks are joining ancestral watch but im not getting notifications"): the shared sign-up list too, the
+      // one his notice, the welcome letter and the members list are made from (the wall already sent there; these forms did not)
+      try { fetch(LIST, { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, keepalive: true,
+        body: new URLSearchParams({ 'form-name': 'tribe-capture', email: em.value.trim(), name: nm ? nm.value : '', source: src, edition: L, page: 'ancestralwatch.com' + location.pathname }).toString() }).catch(function () {}); } catch (e2) {}
+    }
     if (!joined()) markJoined(nm ? nm.value : '', { via: 'form' });
   }, true);
 
