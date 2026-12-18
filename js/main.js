@@ -134,3 +134,36 @@
 /* MailerLite Universal */
 (function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[]).push(arguments);},l=d.createElement(e),l.async=1,l.src=u,n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})(window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
 ml('account','2560671');
+
+/* ============================================================
+   12/18/2026 OPEN YOUR BOOK (Tony: "how does someone who purchase get access at any time"): one way back to a bought
+   Immersive Edition from every page. Adds "Open your book" to the site menu (#primary-nav, before the language links) and to
+   the first list in the site footer. English pages only; a page that already has the link is left as it is.
+   ============================================================ */
+(function () {
+  "use strict";
+  var lang = (document.documentElement.getAttribute("lang") || "en").toLowerCase();
+  if (lang.slice(0, 2) !== "en") return;
+  var HREF = "/open-your-book/", here = location.pathname.indexOf(HREF) === 0;
+  function link(cls) {
+    var li = document.createElement("li"), a = document.createElement("a");
+    if (cls) li.className = cls;
+    a.href = HREF; a.textContent = "Open your book";
+    if (here) a.setAttribute("aria-current", "page");
+    li.appendChild(a); return li;
+  }
+  var nav = document.getElementById("primary-nav");
+  if (nav && !nav.querySelector('a[href="' + HREF + '"]')) {
+    var lt = nav.querySelector(".lang-toggle"), cta = nav.querySelector(".nav__cta");
+    var at = (lt && lt.parentNode && lt.parentNode.parentNode === nav) ? lt.parentNode : (cta && cta.parentNode === nav ? cta : null);
+    nav.insertBefore(link("aw-ye"), at);
+  }
+  // phones: the menu is one swipeable row and only its first few links show, so "Open your book" comes right after Home there
+  if (nav && !document.getElementById("aw-ye-css")) {
+    var st = document.createElement("style"); st.id = "aw-ye-css";
+    st.textContent = "@media (max-width:900px){#primary-nav>li:first-child,#primary-nav>li:first-child>a{order:-2}#primary-nav>li.aw-ye,#primary-nav>li.aw-ye>a{order:-1}}";   // on phones the items are display:contents, so the links themselves are ordered
+    document.head.appendChild(st);
+  }
+  var ful = document.querySelector(".site-footer .footer__grid ul");
+  if (ful && !document.querySelector('.site-footer a[href="' + HREF + '"]')) ful.appendChild(link());
+})();
